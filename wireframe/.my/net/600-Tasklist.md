@@ -7,15 +7,15 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 | Step | What | Size | State |
 | --- | --- | --- | --- |
-| 0 | The conformance set | 2 days | **done 2026-11-19**, with three boxes open: see [610-Step0Findings.md](610-Step0Findings.md) |
-| 1 | The lexer and parser | 4 days | **done 2026-11-19**, with three boxes open: see [620-Step1Findings.md](620-Step1Findings.md) |
-| 2 | The layout and the SVG renderer, theme `clean` | 6 days | **done 2026-11-19**: see [630-Step2And3Findings.md](630-Step2And3Findings.md) |
+| 0 | The conformance set | 2 days | **done 2026-11-19**, with three boxes open: see [610-Step0Findings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/610-Step0Findings.md) |
+| 1 | The lexer and parser | 4 days | **done 2026-11-19**, with three boxes open: see [620-Step1Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/620-Step1Findings.md) |
+| 2 | The layout and the SVG renderer, theme `clean` | 6 days | **done 2026-11-19**: see [630-Step2And3Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/630-Step2And3Findings.md) |
 | 3 | The other themes | 3 days | **done 2026-11-19** |
-| 4 | The command-line tool | 2 days | **done 2026-11-19**, with two boxes open: see [640-Step4Findings.md](640-Step4Findings.md) |
+| 4 | The command-line tool | 2 days | **done 2026-11-19**, with two boxes open: see [640-Step4Findings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/640-Step4Findings.md) |
 | 5a | The hooks: investigate and experiment | 2 days | **done 2026-11-19**; installing the plugin and an SDK session left untried: see [510-HooksFindings.md](510-HooksFindings.md) |
-| 5b | The hooks | 1 day | **built 2026-11-19; installed as a plugin and tried in a new session** ([670-ClientTrial.md](670-ClientTrial.md)): see [500-Hooks.md](500-Hooks.md) |
-| 6 | The skills | 2 days | **written and five of five trials passed, 2026-11-19**: see [660-Step6Findings.md](660-Step6Findings.md) |
-| 7 | The MCP server | 3 days | **built 2026-11-19; tried in a real client the same day** ([670-ClientTrial.md](670-ClientTrial.md)): see [650-Step7Findings.md](650-Step7Findings.md) |
+| 5b | The hooks | 1 day | **built 2026-11-19; installed as a plugin and tried in a new session** ([670-ClientTrial.md](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)): see [500-Hooks.md](500-Hooks.md) |
+| 6 | The skills | 2 days | **written and five of five trials passed, 2026-11-19**: see [660-Step6Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/660-Step6Findings.md) |
+| 7 | The MCP server | 3 days | **built 2026-11-19; tried in a real client the same day** ([670-ClientTrial.md](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)): see [650-Step7Findings.md](https://github.com/jonkeda/Wireframes/blob/54f3443/wireframe/.my/net/650-Step7Findings.md) |
 
 ## Before step 0
 

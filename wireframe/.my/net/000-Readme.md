@@ -23,9 +23,9 @@ the designs of the hooks.
 | 5 | The hooks | [500-Hooks.md](500-Hooks.md) | 2 |
 
 The work as boxes to tick, step by step: [600-Tasklist.md](600-Tasklist.md). What each finished step showed:
-[610-Step0Findings.md](610-Step0Findings.md), [620-Step1Findings.md](620-Step1Findings.md),
-[630-Step2And3Findings.md](630-Step2And3Findings.md), [640-Step4Findings.md](640-Step4Findings.md), [660-Step6Findings.md](660-Step6Findings.md),
-[650-Step7Findings.md](650-Step7Findings.md); the hooks'
+[610-Step0Findings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/610-Step0Findings.md), [620-Step1Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/620-Step1Findings.md),
+[630-Step2And3Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/630-Step2And3Findings.md), [640-Step4Findings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/640-Step4Findings.md), [660-Step6Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/660-Step6Findings.md),
+[650-Step7Findings.md](https://github.com/jonkeda/Wireframes/blob/54f3443/wireframe/.my/net/650-Step7Findings.md); the hooks'
 investigation so far: [510-HooksFindings.md](510-HooksFindings.md).
 
 ## Decided (2026-11-19)
@@ -110,7 +110,7 @@ Learned and not planned:
 
 - **The language had faults, most of them from one cause**: the parser made component nodes the renderer drew as
   an empty box, so a table, a tree, a stepper and most other components showed nothing. Fixed on the owner's word,
-  in both implementations and the set: see [680-LanguageFixes.md](680-LanguageFixes.md), which also lists what
+  in both implementations and the set: see [680-LanguageFixes.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/680-LanguageFixes.md), which also lists what
   was left.
 - **The skills had to be written against the tool, not the documentation**, because the two disagree. A trial by
   a fresh agent found what reading did not (the table).

@@ -28,7 +28,7 @@ refused.
 ### Updating the tool while sessions are open: `wire mcp-host`
 
 A session's `wire mcp` runs from the tool's installed files and holds them, so `dotnet tool update` is refused
-while any session is open (seen in [the client trial](670-ClientTrial.md)). `wire mcp-host` is the server a session
+while any session is open (seen in [the client trial](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)). `wire mcp-host` is the server a session
 starts instead, after Bruinet's `bruinet mcp-host`:
 
 - It copies a **build folder** (`--build`, default `wire/mcp` under the user's local application data) to a snapshot
