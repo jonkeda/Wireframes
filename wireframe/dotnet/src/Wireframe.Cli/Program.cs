@@ -1,4 +1,4 @@
-// The tool `wire` (.my/net/200-Cli.md). All of it is in WireCli.Run; this is the process around it.
+// The tool `wire` (docs/DOTNET_TOOL.md). All of it is in WireCli.Run; this is the process around it.
 using System.Text;
 using Wireframe.Cli;
 

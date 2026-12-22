@@ -1,4 +1,4 @@
-// The trials of the plugin's skills (.my/net/400-Skills.md): five small tasks with a known outcome.
+// The trials of the plugin's skills (plugin/README.md): five small tasks with a known outcome.
 //
 //   node scripts/skill-trials.mjs prepare <folder>   writes each trial's starting files to <folder>/<trial>
 //   node scripts/skill-trials.mjs judge <folder>     judges what an agent left there; exit 1 when a trial failed

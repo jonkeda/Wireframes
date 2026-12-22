@@ -5,7 +5,7 @@ namespace Wireframe.Tests;
 
 /// <summary>
 /// <c>wire hook after-write</c> and <c>wire hook before-stop</c>: the event as Claude Code sends it on standard
-/// input (the shapes seen on 2026-11-19, <c>.my/net/510-HooksFindings.md</c>), the exit code and the output of each.
+/// input (the shapes seen on 2026-11-19), the exit code and the output of each.
 /// </summary>
 public sealed class WireHookTests : IDisposable
 {

@@ -7,7 +7,7 @@ using Wireframe.Mcp;
 
 namespace Wireframe.Tests;
 
-/// <summary>The MCP server <c>wire mcp</c> (<c>.my/net/300-McpServer.md</c>), through an in-process client.</summary>
+/// <summary>The MCP server <c>wire mcp</c> (<c>docs/DOTNET_TOOL.md</c>), through an in-process client.</summary>
 public class McpServerTests
 {
     private static readonly UTF8Encoding Utf8 = new(false);

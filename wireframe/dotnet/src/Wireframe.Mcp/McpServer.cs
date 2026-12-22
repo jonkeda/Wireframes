@@ -5,7 +5,7 @@ using System.Text.Json;
 namespace Wireframe.Mcp;
 
 /// <summary>
-/// The MCP server <c>wire mcp</c> (<c>.my/net/300-McpServer.md</c>): JSON-RPC 2.0 over standard input and output,
+/// The MCP server <c>wire mcp</c> (<c>docs/DOTNET_TOOL.md</c>): JSON-RPC 2.0 over standard input and output,
 /// one JSON message per line. Hand-written on <see cref="JsonDocument"/> and <see cref="Utf8JsonWriter"/>, so it
 /// needs no package and no reflection. It answers the requests of the initialization-based protocol versions
 /// (<see cref="ProtocolVersions"/>): <c>initialize</c>, <c>ping</c>, <c>tools/list</c>, <c>tools/call</c>,

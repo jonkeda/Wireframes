@@ -12,7 +12,7 @@ namespace Wireframe.Cli;
 /// <summary>
 /// The tool <c>wire</c>: a wireframe in, an SVG out. The same arguments and exit codes as the TypeScript tool
 /// (<c>packages/cli</c>), and Markdown, <c>--json</c>, <c>--check</c>, <c>--stdin</c>, <c>--link</c> and
-/// <c>components</c> besides (<c>.my/net/200-Cli.md</c>).
+/// <c>components</c> besides (<c>docs/DOTNET_TOOL.md</c>).
 /// </summary>
 public static class WireCli
 {

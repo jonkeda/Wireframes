@@ -4,7 +4,7 @@ using Wireframe.Markdown;
 namespace Wireframe.Cli;
 
 /// <summary>
-/// The two commands Claude Code runs as hooks (<c>.my/net/500-Hooks.md</c>). Each reads the hook's event as JSON
+/// The two commands Claude Code runs as hooks (<c>plugin/README.md</c>). Each reads the hook's event as JSON
 /// from standard input and answers in the form Claude Code reads.
 /// <list type="bullet">
 /// <item><c>wire hook after-write</c>, for <c>PostToolUse</c> of Write and Edit: renders the wireframes of the file

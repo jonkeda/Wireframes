@@ -11,7 +11,7 @@
     <RootNamespace>Wireframe.Mcp</RootNamespace>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
-    <!-- The MCP server `wire mcp` (.my/net/300-McpServer.md): hosted by the tool, so it stays AOT-friendly too:
+    <!-- The MCP server `wire mcp` (docs/DOTNET_TOOL.md): hosted by the tool, so it stays AOT-friendly too:
          no reflection-based JSON, no dependencies. -->
     <IsAotCompatible>true</IsAotCompatible>
   </PropertyGroup>

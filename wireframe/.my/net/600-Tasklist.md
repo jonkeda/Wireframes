@@ -1,6 +1,6 @@
 # Task list: Wireframe in .NET
 
-The work of [the plan](000-Readme.md), as boxes to tick. A step is done when its gate is ticked; the next step
+The work of [the plan](https://github.com/jonkeda/Wireframes/blob/5e5e790/wireframe/.my/net/000-Readme.md), as boxes to tick. A step is done when its gate is ticked; the next step
 does not start before that. Sizes are the plan's estimates.
 
 When a box is ticked, write the date behind it, and behind a gate what showed it (a test run, a file).
@@ -12,8 +12,8 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 | 2 | The layout and the SVG renderer, theme `clean` | 6 days | **done 2026-11-19**: see [630-Step2And3Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/630-Step2And3Findings.md) |
 | 3 | The other themes | 3 days | **done 2026-11-19** |
 | 4 | The command-line tool | 2 days | **done 2026-11-19**, with two boxes open: see [640-Step4Findings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/640-Step4Findings.md) |
-| 5a | The hooks: investigate and experiment | 2 days | **done 2026-11-19**; installing the plugin and an SDK session left untried: see [510-HooksFindings.md](510-HooksFindings.md) |
-| 5b | The hooks | 1 day | **built 2026-11-19; installed as a plugin and tried in a new session** ([670-ClientTrial.md](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)): see [500-Hooks.md](500-Hooks.md) |
+| 5a | The hooks: investigate and experiment | 2 days | **done 2026-11-19**; installing the plugin and an SDK session left untried: see [510-HooksFindings.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/510-HooksFindings.md) |
+| 5b | The hooks | 1 day | **built 2026-11-19; installed as a plugin and tried in a new session** ([670-ClientTrial.md](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)): see [500-Hooks.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/500-Hooks.md) |
 | 6 | The skills | 2 days | **written and five of five trials passed, 2026-11-19**: see [660-Step6Findings.md](https://github.com/jonkeda/Wireframes/blob/855d237/wireframe/.my/net/660-Step6Findings.md) |
 | 7 | The MCP server | 3 days | **built 2026-11-19; tried in a real client the same day** ([670-ClientTrial.md](https://github.com/jonkeda/Wireframes/blob/73a7d02/wireframe/.my/net/670-ClientTrial.md)): see [650-Step7Findings.md](https://github.com/jonkeda/Wireframes/blob/54f3443/wireframe/.my/net/650-Step7Findings.md) |
 
@@ -28,7 +28,7 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 ## Step 0. The conformance set
 
-[100-ParserAndRenderer.md](100-ParserAndRenderer.md), "The conformance set".
+[100-ParserAndRenderer.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/100-ParserAndRenderer.md), "The conformance set".
 
 - [x] `conformance/cases/` and the naming of a case's files (`.wire`, `.ast.json`, `.diagnostics.json`,
   `.<theme>.svg`) (2026-11-19)
@@ -50,7 +50,7 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 ## Step 1. The lexer and parser
 
-[100-ParserAndRenderer.md](100-ParserAndRenderer.md), "What is ported" and "The surface".
+[100-ParserAndRenderer.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/100-ParserAndRenderer.md), "What is ported" and "The surface".
 
 - [x] `Token`, `TokenKind`, the lexer: indentation into indent and dedent tokens (2026-11-19)
 - [x] The syntax tree's records, with the TypeScript tree's names and fields (2026-11-19)
@@ -66,7 +66,7 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 ## Step 2. The layout and the SVG renderer, theme `clean`
 
-[100-ParserAndRenderer.md](100-ParserAndRenderer.md), "The same bytes".
+[100-ParserAndRenderer.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/100-ParserAndRenderer.md), "The same bytes".
 
 - [x] The layouts: Vertical and Horizontal (2026-11-19)
 - [x] The layouts: Grid (2026-11-19)
@@ -95,7 +95,7 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 ## Step 4. The command-line tool
 
-[200-Cli.md](200-Cli.md).
+[200-Cli.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/200-Cli.md).
 
 - [x] The TypeScript tool's arguments and exit codes: files, `-o`, `-t`, `-w`, `-h`, `-v`, `-f`, `-c`, `-q`,
   `--help`, `--version` (2026-11-19)
@@ -123,7 +123,7 @@ When a box is ticked, write the date behind it, and behind a gate what showed it
 
 ## Step 5a. The hooks: investigate and experiment
 
-[500-Hooks.md](500-Hooks.md), "Investigate and experiment first". Each experiment is a throwaway hook that was run
+[500-Hooks.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/500-Hooks.md), "Investigate and experiment first". Each experiment is a throwaway hook that was run
 in a real session, kept beside the findings.
 
 - [x] Claude Code's documentation of hooks read: the events, each event's JSON, what an exit code and output mean
@@ -145,7 +145,7 @@ in a real session, kept beside the findings.
 
 ## Step 5b. The hooks
 
-[500-Hooks.md](500-Hooks.md), as step 5a left it.
+[500-Hooks.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/500-Hooks.md), as step 5a left it.
 
 - [x] `wire hook after-write`: reads the event; returns at once for a file that holds no wireframe (2026-11-19)
 - [x] It renders the file's blocks and says one line when it wrote something (2026-11-19: it renders; the line was dropped, since nothing a hook prints with exit 0 is shown)
@@ -161,7 +161,7 @@ in a real session, kept beside the findings.
 
 ## Step 6. The skills
 
-[400-Skills.md](400-Skills.md).
+[400-Skills.md](https://github.com/jonkeda/Wireframes/blob/7cb390f/wireframe/.my/net/400-Skills.md).
 
 - [x] The plugin's folder in this repository, with the three skills' places (2026-11-19: `wireframe/plugin`)
 - [x] The five rules that stand at the top of each skill (2026-11-19)
@@ -175,7 +175,7 @@ in a real session, kept beside the findings.
 
 ## Step 7. The MCP server
 
-[300-McpServer.md](300-McpServer.md).
+[300-McpServer.md](https://github.com/jonkeda/Wireframes/blob/5e5e790/wireframe/.my/net/300-McpServer.md).
 
 - [x] Whether Claude Code draws an SVG image from a tool result: tried first, and written down (2026-11-19: tried in a session of the desktop app: the model does not see it. The client saves the SVG as a file and tells the model so; nothing fails. See 670)
 - [x] `wire mcp`, over standard input and output, with a root it does not leave (2026-11-19)

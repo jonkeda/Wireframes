@@ -1,5 +1,5 @@
-// The conformance set: what the Wireframe language is, as files both implementations are held against
-// (.my/net/100-ParserAndRenderer.md). The TypeScript implementation writes the expected files; a file of the set
+// The conformance set: what the Wireframe language is, as files both implementations are held against.
+// The TypeScript implementation writes the expected files; a file of the set
 // changes only when the language changes.
 //
 //   node scripts/conformance.mjs collect   copies the examples and takes the sources out of the tests, as cases
