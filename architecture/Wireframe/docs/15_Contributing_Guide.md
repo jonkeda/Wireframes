@@ -459,7 +459,7 @@ The CI pipeline runs on every push and pull request:
 
 | Job | Description |
 |-----|-------------|
-| `test` | Run tests on Node.js 20.x and 22.x |
+| `test` | Run tests on Node.js 22.x and 24.x |
 | `build` | Build all packages and VS Code extension |
 
 ```yaml

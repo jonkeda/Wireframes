@@ -3,8 +3,7 @@
   "compilerOptions": {
     "rootDir": "src",
     "outDir": "dist",
-    "module": "CommonJS",
-    "moduleResolution": "node"
+    "module": "CommonJS"
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]

@@ -1,2 +1,6 @@
 packages:
   - 'packages/*'
+# Packages whose install script may run: esbuild and vsce fetch the program for this machine.
+allowBuilds:
+  esbuild: true
+  "@vscode/vsce-sign": true
