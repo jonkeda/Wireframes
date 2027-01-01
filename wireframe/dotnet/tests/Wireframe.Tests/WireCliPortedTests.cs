@@ -285,6 +285,7 @@ public sealed class WireCliPortedTests : IDisposable
         var r = Cli("parse", File("a.wire", Valid));
         Assert.Equal(0, r.Code);
         using var json = JsonDocument.Parse(r.Out);
+        Assert.Equal(1, json.RootElement.GetProperty("format").GetInt32());
         Assert.Equal(0, json.RootElement.GetProperty("errors").GetArrayLength());
         Assert.Equal(JsonValueKind.String, json.RootElement.GetProperty("document").GetProperty("type").ValueKind);
         Assert.Contains("Go", json.RootElement.GetProperty("document").GetRawText(), StringComparison.Ordinal);
@@ -311,5 +312,6 @@ public sealed class WireCliPortedTests : IDisposable
         var b = File("b.wire", Valid);
         using var json = JsonDocument.Parse(Cli("parse", a, b).Out);
         Assert.Equal(new[] { a, b }, json.RootElement.EnumerateArray().Select(x => x.GetProperty("file").GetString()));
+        Assert.All(json.RootElement.EnumerateArray(), x => Assert.Equal(1, x.GetProperty("format").GetInt32()));
     }
 }

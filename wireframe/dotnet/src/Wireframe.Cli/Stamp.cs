@@ -27,10 +27,10 @@ public sealed record Stamp(string Version, string Document, string Block, string
             width?.ToString(CultureInfo.InvariantCulture) ?? "-",
             height?.ToString(CultureInfo.InvariantCulture) ?? "-");
 
-    /// <summary>The SHA-256 of the source's UTF-8 bytes, lowercase hexadecimal.</summary>
+    /// <summary>The SHA-256 of the source's UTF-8 bytes, lowercase hexadecimal; its line ends count as LF, whatever git made of them.</summary>
     public static string HashOf(string source)
     {
-        var bytes = SHA256.HashData(new UTF8Encoding(false).GetBytes(source));
+        var bytes = SHA256.HashData(new UTF8Encoding(false).GetBytes(source.Replace("\r\n", "\n", StringComparison.Ordinal)));
         return Convert.ToHexStringLower(bytes);
     }
 

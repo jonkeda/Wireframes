@@ -499,7 +499,11 @@ Config file format (wireframe.config.json):
         json.WriteEndObject();
     }
 
-    /// <summary>The <c>parse</c> command: <c>{ document, errors }</c> as JSON (an array of <c>{ file, document, errors }</c>
+    /// <summary>The version of what <c>parse</c> prints, for a program that reads it. It goes up when a name or a meaning in
+    /// it changes or goes; something new beside the rest leaves it as it is. As <c>PARSE_FORMAT</c> in the TypeScript tool.</summary>
+    private const int ParseFormat = 1;
+
+    /// <summary>The <c>parse</c> command: <c>{ format, document, errors }</c> as JSON (an array of <c>{ format, file, document, errors }</c>
     /// for several inputs).</summary>
     private static int ParseFiles(List<string> inputs, bool strict, string workingDirectory, TextWriter stdout, TextWriter stderr)
     {
@@ -557,6 +561,7 @@ Config file format (wireframe.config.json):
     private static void WriteParse(Utf8JsonWriter json, string? file, ParseResult? result)
     {
         json.WriteStartObject();
+        json.WriteNumber("format", ParseFormat);
         if (file is not null)
         {
             json.WriteString("file", file);

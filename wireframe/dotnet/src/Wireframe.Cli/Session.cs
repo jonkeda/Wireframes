@@ -726,6 +726,10 @@ internal sealed partial class Session
         return errors == 0;
     }
 
+    // Git may check a picture out with the line ends of Windows; that changes nothing about it.
+    private static bool SameText(string path, string text) =>
+        File.ReadAllText(path, WireCli.Utf8).ReplaceLineEndings("\n") == text.ReplaceLineEndings("\n");
+
     private static bool SameBytes(string path, byte[] bytes)
     {
         try
@@ -761,7 +765,7 @@ internal sealed partial class Session
         }
 
         var svg = WireframeCompiler.Compile(unit.Source, renderOptions).Svg;
-        return svg.Length > 0 && SameBytes(outFull, WireCli.Utf8.GetBytes(svg)) ? "up-to-date" : "stale";
+        return svg.Length > 0 && SameText(outFull, svg) ? "up-to-date" : "stale";
     }
 
     private void Report(Unit unit, CliResult result, IReadOnlyList<Wireframe.Syntax.Diagnostic> diagnostics)

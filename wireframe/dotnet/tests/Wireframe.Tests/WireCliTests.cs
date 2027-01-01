@@ -169,6 +169,21 @@ public sealed class WireCliTests : IDisposable
         Assert.True(folder.Exists("spec.2.svg"));
     }
 
+    // Git on Windows may check a text file out with CRLF.
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void Check_passes_over_the_line_ends(bool stamp)
+    {
+        folder.File("a.wire", Valid.ReplaceLineEndings("\n"));
+        Assert.Equal(0, folder.Run(stamp ? ["a.wire", "--stamp"] : ["a.wire"]).Code);
+
+        folder.File("a.wire", Valid.ReplaceLineEndings("\r\n"));
+        folder.File("a.svg", folder.Read("a.svg").ReplaceLineEndings("\r\n"));
+
+        Assert.Equal(0, folder.Run("--check", "a.wire").Code);
+    }
+
     [Fact]
     public void Check_on_a_wire_file_renders_and_compares_when_the_svg_has_no_stamp()
     {

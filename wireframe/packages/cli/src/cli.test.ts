@@ -276,6 +276,7 @@ describe('run', () => {
       const r = cli(['parse', file('a.wire', VALID)]);
       expect(r.code).toBe(0);
       const json = JSON.parse(r.out.join('\n'));
+      expect(json.format).toBe(1);
       expect(json.errors).toEqual([]);
       expect(json.document.type).toBeDefined();
       expect(JSON.stringify(json.document)).toContain('Go');
@@ -292,11 +293,12 @@ describe('run', () => {
       expect(r.err[0]).toContain(`${input}:3:`);
     });
 
-    it('prints an array of { file, document, errors } for several inputs', () => {
+    it('prints an array of { format, file, document, errors } for several inputs', () => {
       const a = file('a.wire', VALID);
       const b = file('b.wire', VALID);
       const json = JSON.parse(cli(['parse', a, b]).out.join('\n'));
       expect(json.map((x: { file: string }) => x.file)).toEqual([a, b]);
+      expect(json.map((x: { format: number }) => x.format)).toEqual([1, 1]);
     });
   });
 });

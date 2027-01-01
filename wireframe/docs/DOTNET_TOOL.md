@@ -24,6 +24,9 @@ dotnet tool install --global wireframe.cli --add-source dotnet/src/Wireframe.Cli
 wire --version
 ```
 
+After a change, pack it again and install it with `dotnet tool update`, or with `dotnet tool uninstall` first when the version
+stayed the same. A build of the repository also works without installing: `dotnet <...>/wire.dll`.
+
 ## A first picture
 
 ```bash
@@ -87,7 +90,11 @@ command line.
 document or of another input, or an id in the same wireframe; `@:back` and `@:close` always do. The check knows the
 attributes of the whole language, not which element reads which: `rows=` on a `Button` is not reported.
 
-Other commands: `wire parse <file>` prints the parse tree as JSON; `wire components [<name>]` lists the words of
+`wire parse <file>` prints the parse tree as JSON: `{ "format": 1, "document": …, "errors": […] }`, and a list of these, each
+with its `file`, for more files. A program that reads it checks `format`: the number goes up when a name or a meaning in the
+JSON changes or goes, and stays when something is added.
+
+Other commands: `wire components [<name>]` lists the words of
 the language.
 
 ## The MCP server
@@ -119,7 +126,8 @@ before it stops that no picture it touched is stale. See `plugin/README.md`. `wi
 wire --check docs
 ```
 
-fails the step when a picture is stale or missing.
+fails the step when a picture is stale or missing. The line ends of the source and the picture do not matter, so a clone on
+Windows with CRLF passes too.
 
 ## What it does not do yet
 

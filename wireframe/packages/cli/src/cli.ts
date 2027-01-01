@@ -370,12 +370,18 @@ export function compileFile(inputPath: string, options: CompileFileOptions, io: 
 }
 
 /**
- * The `parse` command: print { document, errors } as JSON to stdout
- * (an array of { file, document, errors } for several inputs).
+ * The version of what `parse` prints, for a program that reads it. It goes up when a name or a meaning in it changes
+ * or goes; something new beside the rest leaves it as it is. As `ParseFormat` in the .NET tool.
+ */
+const PARSE_FORMAT = 1;
+
+/**
+ * The `parse` command: print { format, document, errors } as JSON to stdout
+ * (an array of { format, file, document, errors } for several inputs).
  */
 function parseFiles(inputs: string[], strict: boolean, io: CLIIO): number {
   let failed = false;
-  const results: Array<{ file: string; document: unknown; errors: Array<{ message: string; line: number; column: number }> }> = [];
+  const results: Array<{ format: number; file: string; document: unknown; errors: Array<{ message: string; line: number; column: number }> }> = [];
   for (const file of inputs) {
     const source = readSource(file, io);
     if (source === undefined) {
@@ -388,10 +394,10 @@ function parseFiles(inputs: string[], strict: boolean, io: CLIIO): number {
       io.stderr(formatError(file, error));
     }
     if (mapped.length > 0) failed = true;
-    results.push({ file, document: document ?? null, errors: mapped });
+    results.push({ format: PARSE_FORMAT, file, document: document ?? null, errors: mapped });
   }
   const json = inputs.length === 1
-    ? results.map(({ document, errors }) => ({ document, errors }))[0] ?? { document: null, errors: [] }
+    ? results.map(({ format, document, errors }) => ({ format, document, errors }))[0] ?? { format: PARSE_FORMAT, document: null, errors: [] }
     : results;
   io.stdout(JSON.stringify(json, null, 2));
   return failed ? 1 : 0;

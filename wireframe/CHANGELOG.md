@@ -28,6 +28,9 @@ theme. Both implementations are tested against it; `pnpm conformance:check` and 
 reads and a target (`@name`) that leads nowhere are errors, with the nearest name as a hint. Off by default.
 `conformance/strict.json` holds what it says of every case.
 
+**`format` in what `wire parse` prints** (both command-line tools): the version of the JSON, `1`, so a program that
+reads it can say that it does not fit, instead of finding nothing.
+
 ### Changed
 
 - The VS Code Markdown preview takes a fence with more than the language on it (` ```wireframe id=login `).
