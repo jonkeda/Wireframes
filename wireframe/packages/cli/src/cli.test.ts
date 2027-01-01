@@ -154,6 +154,18 @@ describe('run', () => {
     expect(cli(['-v', file('ok.wire', VALID)]).code).toBe(0);
   });
 
+  it('--strict reports an attribute nothing reads and a target that leads nowhere', () => {
+    const input = file('a.wire', 'wireframe\n    Button "Go" widht=200 @Beside\n    Button "Off" @Nowhere\n/wireframe\n');
+    file('Beside.wire', VALID);
+    for (const args of [['--validate', input], [input], ['parse', input]]) {
+      expect(cli(args).code).toBe(0);
+      const r = cli([...args, '--strict']);
+      expect(r.code).toBe(1);
+      expect(r.err[0]).toContain(":2:5: error: Nothing reads the attribute 'widht'. Did you mean 'width'?");
+      expect(r.err[1]).toContain(":3:5: error: '@Nowhere' leads nowhere");
+    }
+  });
+
   it("uses the document's own style when no --theme is given", () => {
     const input = file('s.wire', SKETCH);
     const out = file('s.svg');

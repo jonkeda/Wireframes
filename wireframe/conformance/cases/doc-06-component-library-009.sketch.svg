@@ -10,7 +10,7 @@
   
   <rect width="100%" height="100%" fill="#fefefe" />
   <path d="M16.0 16.5 Q400.0 20.7 784.0 16.5 M784.9 16.0 Q787.7 52.0 784.0 88.0 M784.0 87.4 Q400.0 84.1 16.0 88.5 M15.2 88.0 Q14.1 52.0 15.3 16.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="App Name"><text x="32" y="47" class="wire-text">App Name</text></g><g role="group" aria-label="JD"><g>
-      <circle cx="148" cy="52" r="20" fill="#4a90d9" />
-      <text x="148" y="56.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
+      <circle cx="748" cy="52" r="20" fill="#4a90d9" />
+      <text x="748" y="56.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
     </g></g>
 </svg>

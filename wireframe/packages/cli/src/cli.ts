@@ -7,7 +7,7 @@
 
 import * as fs from 'node:fs';
 import * as path from 'node:path';
-import { compile, parse } from '@jonkeda/wireframe-core';
+import { checkStrict, compile, parse } from '@jonkeda/wireframe-core';
 
 export interface CLIOptions {
   command: 'compile' | 'parse';
@@ -19,6 +19,7 @@ export interface CLIOptions {
   validate?: boolean;
   watch?: boolean;
   force?: boolean;
+  strict?: boolean;
   config?: string;
   help?: boolean;
   version?: boolean;
@@ -71,6 +72,10 @@ Options:
   -v, --validate        Validate only, don't render
   -f, --force           Write the SVG even when the source has (recoverable) errors;
                         the errors are still reported and the exit code is still 1
+  --strict              Also an error: an attribute nothing reads (widht=200) and a
+                        target that leads nowhere (@Nowhere). A target is a .wire
+                        file beside the input or among the inputs, by its name,
+                        or an id in the same wireframe
   --watch               Watch for file changes and recompile
   -c, --config <file>   Load configuration from JSON file
   -q, --quiet           Suppress non-error output
@@ -115,12 +120,13 @@ const VALUE_FLAGS: Record<string, 'output' | 'width' | 'height' | 'theme' | 'con
   '--config': 'config',
 };
 
-const BOOLEAN_FLAGS: Record<string, 'validate' | 'watch' | 'force' | 'quiet' | 'help' | 'version'> = {
+const BOOLEAN_FLAGS: Record<string, 'validate' | 'watch' | 'force' | 'strict' | 'quiet' | 'help' | 'version'> = {
   '-v': 'validate',
   '--validate': 'validate',
   '--watch': 'watch',
   '-f': 'force',
   '--force': 'force',
+  '--strict': 'strict',
   '-q': 'quiet',
   '--quiet': 'quiet',
   '--help': 'help',
@@ -282,6 +288,19 @@ export interface CompileFileOptions {
   validate?: boolean;
   force?: boolean;
   quiet?: boolean;
+  /** Set for --strict: all the inputs, whose names are screens a target may lead to */
+  strictInputs?: readonly string[];
+}
+
+/** The errors of the strict check; a screen is a .wire file beside the input or among the inputs */
+function strictErrors(source: string, inputPath: string, inputs: readonly string[]): ReturnType<typeof mapErrors> {
+  const { document } = parse(source);
+  if (!document) {
+    return [];
+  }
+  const beside = fs.readdirSync(path.dirname(path.resolve(inputPath))).filter((name) => /\.wire$/i.test(name)).sort();
+  const screens = [...inputs, ...beside].map((file) => path.parse(file).name);
+  return mapErrors(checkStrict(document, screens));
 }
 
 /**
@@ -293,9 +312,11 @@ export function compileFile(inputPath: string, options: CompileFileOptions, io: 
     return false;
   }
 
+  const strict = options.strictInputs ? strictErrors(source, inputPath, options.strictInputs) : [];
+
   // Validate only mode
   if (options.validate) {
-    const errors = mapErrors(parse(source).errors);
+    const errors = [...mapErrors(parse(source).errors), ...strict];
     for (const error of errors) {
       io.stderr(formatError(inputPath, error));
     }
@@ -306,11 +327,13 @@ export function compileFile(inputPath: string, options: CompileFileOptions, io: 
   }
 
   // Compile to SVG
-  const { svg, errors } = compile(source, {
+  const compiled = compile(source, {
     ...(options.width ? { width: options.width } : {}),
     ...(options.height ? { height: options.height } : {}),
     ...(options.theme ? { theme: options.theme } : {}),
   });
+  const svg = compiled.svg;
+  const errors = [...compiled.errors, ...strict];
 
   for (const error of errors) {
     io.stderr(formatError(inputPath, error));
@@ -350,7 +373,7 @@ export function compileFile(inputPath: string, options: CompileFileOptions, io: 
  * The `parse` command: print { document, errors } as JSON to stdout
  * (an array of { file, document, errors } for several inputs).
  */
-function parseFiles(inputs: string[], io: CLIIO): number {
+function parseFiles(inputs: string[], strict: boolean, io: CLIIO): number {
   let failed = false;
   const results: Array<{ file: string; document: unknown; errors: Array<{ message: string; line: number; column: number }> }> = [];
   for (const file of inputs) {
@@ -360,7 +383,7 @@ function parseFiles(inputs: string[], io: CLIIO): number {
       continue;
     }
     const { document, errors } = parse(source);
-    const mapped = mapErrors(errors);
+    const mapped = [...mapErrors(errors), ...(strict ? strictErrors(source, file, inputs) : [])];
     for (const error of mapped) {
       io.stderr(formatError(file, error));
     }
@@ -423,7 +446,7 @@ export function run(argv: string[], io: CLIIO): number | undefined {
   }
 
   if (options.command === 'parse') {
-    return parseFiles(options.inputs, io);
+    return parseFiles(options.inputs, !!options.strict, io);
   }
 
   // Merge options with config (CLI takes precedence)
@@ -466,6 +489,7 @@ export function run(argv: string[], io: CLIIO): number | undefined {
     theme,
     validate: options.validate,
     force: options.force,
+    strictInputs: options.strict ? options.inputs : undefined,
     // Never mix status lines into SVG on stdout
     quiet: options.quiet || output === STDOUT,
   });

@@ -1,0 +1,36 @@
+wireframe clean
+    Card w=560
+        Horizontal gap=8
+            Heading "Library" level=2
+            Spacer
+            Button "Open a text" primary
+        /Horizontal
+        Horizontal gap=8
+            Spacer
+            Button "In the middle"
+            Spacer
+        /Horizontal
+        Horizontal gap=8
+            Button "Own width"
+            Spacer w=40
+            Button "After 40"
+        /Horizontal
+        Horizontal gap=8
+            Button "No room" w=300
+            Spacer
+            Button "No room" w=300
+        /Horizontal
+        Horizontal gap=8
+            Vertical
+                Label "This one takes the room"
+            /Vertical
+            Spacer
+            Button "Far side"
+        /Horizontal
+        Horizontal gap=8 justify=between
+            Button "Spacer"
+            Spacer
+            Button "And justify"
+        /Horizontal
+    /Card
+/wireframe

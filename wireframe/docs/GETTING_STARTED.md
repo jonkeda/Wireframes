@@ -175,7 +175,7 @@ wireframe sketch
 - `Label` - Text label (supports `**bold**`, `*italic*`)
 - `Link` - Hyperlink (`Label "Click here" @Target`)
 - `Separator` - Horizontal line
-- `Spacer` - Flexible spacer
+- `Spacer` - In a `Horizontal`, takes the room that is left, so what follows goes to the far side
 
 ### Input
 - `TextInput` - Single-line text

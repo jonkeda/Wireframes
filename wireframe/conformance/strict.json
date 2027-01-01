@@ -1,0 +1,297 @@
+{
+  "errors": {
+    "demo-dashboard": [
+      "16,21: '@Profile' leads nowhere: no screen or id has that name.",
+      "17,21: '@Settings' leads nowhere: no screen or id has that name.",
+      "19,21: '@Logout' leads nowhere: no screen or id has that name.",
+      "26,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "26,17: '@Dashboard' leads nowhere: no screen or id has that name.",
+      "27,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "27,17: '@Analytics' leads nowhere: no screen or id has that name.",
+      "28,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "28,17: '@Reports' leads nowhere: no screen or id has that name.",
+      "29,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "29,17: '@Users' leads nowhere: no screen or id has that name.",
+      "30,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "30,17: '@Settings' leads nowhere: no screen or id has that name.",
+      "80,33: '@Activity' leads nowhere: no screen or id has that name."
+    ],
+    "demo-login": [
+      "41,9: '@Register' leads nowhere: no screen or id has that name."
+    ],
+    "doc-00-language-specification-016": [
+      "7,5: '@NextPage' leads nowhere: no screen or id has that name."
+    ],
+    "doc-00-language-specification-025": [
+      "3,5: '@TargetPage' leads nowhere: no screen or id has that name.",
+      "4,5: Nothing reads the attribute 'url'."
+    ],
+    "doc-00-language-specification-027": [
+      "4,5: Nothing reads the attribute 'group'."
+    ],
+    "doc-00-language-specification-041": [
+      "2,5: '@Dashboard' leads nowhere: no screen or id has that name.",
+      "4,5: '@:modal:HelpDialog' leads nowhere: no screen or id has that name.",
+      "5,5: '@TermsPage' leads nowhere: no screen or id has that name."
+    ],
+    "doc-01-basic-components-002": [
+      "3,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "4,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "5,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "6,9: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-01-basic-components-004": [
+      "4,9: Nothing reads the attribute 'href'."
+    ],
+    "doc-01-basic-components-005": [
+      "3,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "4,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "5,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "6,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "7,9: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-02-forms-011": [
+      "4,9: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-03-containers-layouts-014": [
+      "4,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "5,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "6,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "8,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "9,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "10,13: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-04-navigation-002": [
+      "3,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "4,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "5,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "7,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "8,9: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-04-navigation-003": [
+      "3,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "4,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "5,9: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-04-navigation-010": [
+      "27,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "28,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "29,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "31,21: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-05-data-display-011": [
+      "15,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "28,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "41,21: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-06-component-library-018": [
+      "2,5: Nothing reads the attribute 'position'."
+    ],
+    "doc-06-component-library-019": [
+      "7,5: '@login' leads nowhere: no screen or id has that name."
+    ],
+    "doc-06-component-library-028": [
+      "2,5: '@target' leads nowhere: no screen or id has that name.",
+      "3,5: Nothing reads the attribute 'href'."
+    ],
+    "doc-06-component-library-044": [
+      "2,5: Nothing reads the attribute 'pages'. Did you mean 'page'?"
+    ],
+    "doc-06-component-library-046": [
+      "4,5: Nothing reads the attribute 'lines'."
+    ],
+    "doc-06-component-library-055": [
+      "3,9: '@home' leads nowhere: no screen or id has that name.",
+      "4,9: '@dashboard' leads nowhere: no screen or id has that name.",
+      "6,9: '@settings' leads nowhere: no screen or id has that name."
+    ],
+    "doc-06-component-library-056": [
+      "4,5: '@target' leads nowhere: no screen or id has that name."
+    ],
+    "doc-06-component-library-058": [
+      "3,9: '@home' leads nowhere: no screen or id has that name.",
+      "4,9: '@products' leads nowhere: no screen or id has that name.",
+      "10,9: '@home' leads nowhere: no screen or id has that name.",
+      "11,9: '@products' leads nowhere: no screen or id has that name."
+    ],
+    "doc-06-component-library-059": [
+      "2,5: '@navigation' leads nowhere: no screen or id has that name."
+    ],
+    "doc-07-wireframes-in-markdown-003": [
+      "7,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "15,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "16,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "17,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "18,21: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-07-wireframes-in-markdown-006": [
+      "5,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "8,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "26,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "27,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "28,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "29,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "31,21: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "38,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "39,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "40,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "41,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "42,17: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-07-wireframes-in-markdown-008": [
+      "17,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "18,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "19,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "20,13: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-13-examples-gallery-004": [
+      "9,13: '@forgot' leads nowhere: no screen or id has that name."
+    ],
+    "doc-13-examples-gallery-008": [
+      "2,5: Nothing reads the attribute 'columns'."
+    ],
+    "doc-13-examples-gallery-009": [
+      "7,21: '@home' leads nowhere: no screen or id has that name.",
+      "8,21: '@about' leads nowhere: no screen or id has that name.",
+      "9,21: '@contact' leads nowhere: no screen or id has that name."
+    ],
+    "doc-13-examples-gallery-012": [
+      "3,9: '@home' leads nowhere: no screen or id has that name.",
+      "4,9: '@products' leads nowhere: no screen or id has that name.",
+      "5,9: '@electronics' leads nowhere: no screen or id has that name."
+    ],
+    "doc-13-examples-gallery-014": [
+      "14,17: Nothing reads the attribute 'color'.",
+      "28,17: Nothing reads the attribute 'color'."
+    ],
+    "doc-13-examples-gallery-015": [
+      "2,5: Nothing reads the attribute 'columns'.",
+      "9,17: Nothing reads the attribute 'color'.",
+      "19,17: Nothing reads the attribute 'color'.",
+      "29,17: Nothing reads the attribute 'color'."
+    ],
+    "doc-13-examples-gallery-019": [
+      "28,13: Nothing reads the attribute 'columns'.",
+      "32,21: Nothing reads the attribute 'color'.",
+      "37,21: Nothing reads the attribute 'color'.",
+      "42,21: Nothing reads the attribute 'color'.",
+      "47,21: Nothing reads the attribute 'color'."
+    ],
+    "doc-13-examples-gallery-020": [
+      "6,13: '@home' leads nowhere: no screen or id has that name.",
+      "7,13: '@electronics' leads nowhere: no screen or id has that name.",
+      "8,13: '@laptops' leads nowhere: no screen or id has that name.",
+      "20,21: '@reviews' leads nowhere: no screen or id has that name."
+    ],
+    "doc-13-examples-gallery-021": [
+      "10,21: Nothing reads the attribute 'color'."
+    ],
+    "doc-examples-002": [
+      "17,13: '@ForgotPassword' leads nowhere: no screen or id has that name."
+    ],
+    "doc-examples-004": [
+      "13,13: Nothing reads the attribute 'pattern'.",
+      "24,13: '@Login' leads nowhere: no screen or id has that name."
+    ],
+    "doc-examples-006": [
+      "10,13: Nothing reads the attribute 'checked'. Write 'checked' as a bare word.",
+      "16,13: Nothing reads the attribute 'checked'. Write 'checked' as a bare word."
+    ],
+    "doc-examples-007": [
+      "5,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "6,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "7,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "8,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "13,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "14,13: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "15,13: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ],
+    "doc-examples-009": [
+      "3,9: '@Home' leads nowhere: no screen or id has that name.",
+      "4,9: '@Products' leads nowhere: no screen or id has that name.",
+      "5,9: '@Electronics' leads nowhere: no screen or id has that name."
+    ],
+    "doc-examples-010": [
+      "16,13: Nothing reads the attribute 'pages'. Did you mean 'page'?"
+    ],
+    "doc-examples-015": [
+      "3,9: Nothing reads the attribute 'completed'. Write 'completed' as a bare word."
+    ],
+    "doc-examples-017": [
+      "26,25: '@Home' leads nowhere: no screen or id has that name.",
+      "27,25: '@Electronics' leads nowhere: no screen or id has that name.",
+      "45,25: Nothing reads the attribute 'selected'. Write 'selected' as a bare word."
+    ],
+    "doc-examples-023": [
+      "17,13: Nothing reads the attribute 'pages'. Did you mean 'page'?"
+    ],
+    "doc-examples-029": [
+      "9,13: Nothing reads the attribute 'pattern'."
+    ],
+    "example-avatar": [
+      "37,17: Nothing reads the attribute 'initials'.",
+      "41,17: Nothing reads the attribute 'initials'.",
+      "45,17: Nothing reads the attribute 'initials'."
+    ],
+    "example-link": [
+      "10,13: Nothing reads the attribute 'url'.",
+      "11,13: '@external' leads nowhere: no screen or id has that name."
+    ],
+    "example-sidebar": [
+      "31,9: Nothing reads the attribute 'side'. Did you mean 'size'?"
+    ],
+    "example-slider": [
+      "31,13: Nothing reads the attribute 'value2'. Did you mean 'value'?"
+    ],
+    "extra-breadcrumb": [
+      "3,9: '@home' leads nowhere: no screen or id has that name."
+    ],
+    "extra-modifier-editable-and-booleans": [
+      "4,9: Nothing reads the attribute 'editable'. Write 'editable' as a bare word.",
+      "5,9: Nothing reads the attribute 'editable'. Write 'editable' as a bare word.",
+      "7,5: Nothing reads the attribute 'checked'. Write 'checked' as a bare word.",
+      "8,5: Nothing reads the attribute 'checked'. Write 'checked' as a bare word."
+    ],
+    "extra-words-of-javascript": [
+      "3,5: Nothing reads the attribute 'constructor'.",
+      "3,5: Nothing reads the attribute 'valueOf'. Did you mean 'value'?"
+    ],
+    "strict-attributes": [
+      "3,5: Nothing reads the attribute 'gpa'. Did you mean 'gap'?",
+      "4,9: Nothing reads the attribute 'widht'. Did you mean 'width'?",
+      "4,9: Nothing reads the attribute 'heigth'. Did you mean 'height'?",
+      "5,9: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "6,9: Nothing reads the attribute 'checked'. Write 'checked' as a bare word.",
+      "7,9: Nothing reads the attribute 'mesage'.",
+      "9,13: Nothing reads the attribute 'colour'.",
+      "11,13: Nothing reads the attribute 'wd'.",
+      "14,13: Nothing reads the attribute 'valeu'. Did you mean 'value'?"
+    ],
+    "strict-targets": [
+      "9,9: '@Nowhere' leads nowhere: no screen or id has that name.",
+      "10,9: '@Libary' leads nowhere: no screen or id has that name. Did you mean 'Library'?",
+      "11,9: '@btnright' leads nowhere: no screen or id has that name. Did you mean 'btnRight'?",
+      "12,9: '@:modal:Help' leads nowhere: no screen or id has that name.",
+      "13,9: '@:drawer:Raeder' leads nowhere: no screen or id has that name. Did you mean 'Reader'?",
+      "14,9: '@:bakc' is not a special target: use @:back, @:close, @:modal:<name> or @:drawer:<name>."
+    ],
+    "test-hardening-012": [
+      "3,5: '@Departments' leads nowhere: no screen or id has that name."
+    ],
+    "test-hardening-016": [
+      "3,5: '@Overzicht_Categorieën' leads nowhere: no screen or id has that name."
+    ],
+    "test-hardening-020": [
+      "2,5: Nothing reads the attribute 'message'.",
+      "2,5: Nothing reads the attribute 'note'."
+    ],
+    "test-markdown-integration-015": [
+      "8,17: Nothing reads the attribute 'icon'. Write the icon as '$name'.",
+      "9,17: Nothing reads the attribute 'icon'. Write the icon as '$name'."
+    ]
+  },
+  "screens": [
+    "Library",
+    "Reader"
+  ]
+}

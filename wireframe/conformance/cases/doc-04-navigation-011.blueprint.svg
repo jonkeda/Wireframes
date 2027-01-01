@@ -25,7 +25,7 @@
       <rect x="32" y="328" width="100" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
       <text x="82" y="351" text-anchor="middle" class="wire-text" style="fill: #ffffff">Back</text>
     </g></g><g role="button" aria-label="Continue"><g opacity="1">
-      <rect x="164" y="328" width="100" height="36" rx="4" fill="#ffffff" stroke="#4a7ab0" stroke-width="1" />
-      <text x="214" y="351" text-anchor="middle" class="wire-text" style="fill: #1e3a5f">Continue</text>
+      <rect x="400" y="328" width="100" height="36" rx="4" fill="#ffffff" stroke="#4a7ab0" stroke-width="1" />
+      <text x="450" y="351" text-anchor="middle" class="wire-text" style="fill: #1e3a5f">Continue</text>
     </g></g>
 </svg>

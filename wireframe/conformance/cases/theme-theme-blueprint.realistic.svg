@@ -10,12 +10,12 @@
   <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.15" /></filter></defs>
   <rect width="100%" height="100%" fill="#ffffff" />
   <g role="group" aria-label="Blueprint Theme"><text x="16" y="31" class="wire-text wire-text-bold">Blueprint Theme</text></g><g role="group" aria-label="A technical style reminiscent of engineering blueprints and schematics."><text x="16" y="67" class="wire-text">A technical style reminiscent of engineering blueprints and schematics.</text></g><g role="group"><line x1="16" y1="88" x2="216" y2="88" stroke="#dee2e6" stroke-width="1" /></g><rect x="16" y="105" width="768" height="72" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="ACME Dashboard"><text x="32" y="136" class="wire-text wire-text-bold">ACME Dashboard</text></g><g role="textbox" aria-label="Search..." aria-placeholder="Search..."><g>
-      <rect x="224" y="121" width="200" height="36" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1" />
-      <text x="236" y="144" class="wire-text wire-text-secondary">Search...</text>
+      <rect x="512" y="121" width="200" height="36" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1" />
+      <text x="524" y="144" class="wire-text wire-text-secondary">Search...</text>
       
     </g></g><g role="group" aria-label="JD"><g>
-      <circle cx="460" cy="141" r="20" fill="#0d6efd" />
-      <text x="460" y="145.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
+      <circle cx="748" cy="141" r="20" fill="#0d6efd" />
+      <text x="748" y="145.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
     </g></g><rect x="16" y="193" width="376" height="208" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="Navigation"><text x="32" y="224" class="wire-text wire-text-bold">Navigation</text></g><g>
       <rect x="32" y="233" width="180" height="152" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1" filter="url(#shadow)" />
       
@@ -63,5 +63,5 @@
     </g></g><g role="button" aria-label="Reset"><g opacity="1">
       <rect x="532" y="389" width="100" height="36" rx="6" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
       <text x="582" y="412" text-anchor="middle" class="wire-text" style="fill: #212529">Reset</text>
-    </g></g><rect x="16" y="457" width="768" height="52" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="System v2.1.0"><text x="32" y="488" class="wire-text">System v2.1.0</text></g><g role="group" aria-label="Last updated: 2025-12-27"><text x="184" y="488" class="wire-text">Last updated: 2025-12-27</text></g>
+    </g></g><rect x="16" y="457" width="768" height="52" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="System v2.1.0"><text x="32" y="488" class="wire-text">System v2.1.0</text></g><g role="group" aria-label="Last updated: 2025-12-27"><text x="576" y="488" class="wire-text">Last updated: 2025-12-27</text></g>
 </svg>

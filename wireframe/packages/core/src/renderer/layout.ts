@@ -961,6 +961,12 @@ export class LayoutEngine {
       ? Math.max(0, (context.availableWidth - gaps - fixedTotal) / flexCount)
       : 0;
 
+    // With no such child, the Spacers without a width of their own share it: what follows one goes to the far side
+    const spacers = flexCount > 0 ? 0 : children.filter((child) => this.isGrowingSpacer(child)).length;
+    const spacerExtra = spacers > 0
+      ? Math.max(0, context.availableWidth - gaps - fixedTotal) / spacers
+      : 0;
+
     children.forEach((child, i) => {
       const childContext: LayoutContext = {
         x,
@@ -971,11 +977,19 @@ export class LayoutEngine {
       };
 
       const layout = this.layoutElement(child, childContext);
+      if (spacerExtra > 0 && this.isGrowingSpacer(child)) {
+        layout.bounds.width += spacerExtra;
+      }
       layouts.push(layout);
       x = layout.bounds.x + layout.bounds.width + gap;
     });
 
     return layouts;
+  }
+
+  /** A Spacer that takes the room a row has left: one without a width of its own */
+  private isGrowingSpacer(child: ElementNode): boolean {
+    return isControlNode(child) && child.controlType === 'Spacer' && !this.getSizeAttribute(child, 'w');
   }
 
   /**

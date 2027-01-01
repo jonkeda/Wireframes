@@ -82,6 +82,11 @@ Options:
                         the errors are still reported and the exit code is still 1
   --check               Write nothing; exit 1 when an SVG is missing or is not what
                         its source renders to now with these options
+  --strict              Also an error: an attribute nothing reads (widht=200) and a
+                        target that leads nowhere (@Nowhere). A target is a .wire
+                        file beside the input or among the inputs, by its name, a
+                        block id of the document or of another input, or an id
+                        in the same wireframe
   --stamp               Start the SVG of a .wire file with the stamp line (below)
   --link                Write or update an image line under each block of a
                         Markdown input, between <!-- wire:image --> markers
@@ -210,7 +215,7 @@ Config file format (wireframe.config.json):
                         throw new UsageError("No input file(s) specified");
                     }
 
-                    return ParseFiles(options.Inputs, workingDirectory, stdout, stderr);
+                    return ParseFiles(options.Inputs, options.Strict, workingDirectory, stdout, stderr);
                 default:
                     var config = options.Config is not null ? CliConfig.Load(options.Config, workingDirectory) : new CliConfig();
                     return new Session(options, config, stdin, stdout, stderr, workingDirectory).Run(cancel);
@@ -496,10 +501,11 @@ Config file format (wireframe.config.json):
 
     /// <summary>The <c>parse</c> command: <c>{ document, errors }</c> as JSON (an array of <c>{ file, document, errors }</c>
     /// for several inputs).</summary>
-    private static int ParseFiles(List<string> inputs, string workingDirectory, TextWriter stdout, TextWriter stderr)
+    private static int ParseFiles(List<string> inputs, bool strict, string workingDirectory, TextWriter stdout, TextWriter stderr)
     {
         var failed = false;
         var results = new List<(string File, ParseResult Result)>();
+        var screens = new ScreenNames(inputs.Select(i => Path.GetFullPath(i, workingDirectory)));
         foreach (var file in inputs)
         {
             var source = ReadText(Path.GetFullPath(file, workingDirectory));
@@ -511,6 +517,11 @@ Config file format (wireframe.config.json):
             }
 
             var result = WireframeParser.Parse(source);
+            if (strict)
+            {
+                result = screens.Check(result, Path.GetFullPath(file, workingDirectory), null);
+            }
+
             foreach (var d in result.Diagnostics)
             {
                 Line(stderr, FormatError(file, d.Line, d.Column, d.Message));

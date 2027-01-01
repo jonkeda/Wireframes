@@ -3,6 +3,7 @@ using System.Text;
 using System.Text.RegularExpressions;
 using Wireframe.Markdown;
 using Wireframe.Rendering;
+using Wireframe.Syntax;
 
 namespace Wireframe.Cli;
 
@@ -69,6 +70,7 @@ internal sealed partial class Session
     private readonly int? width;
     private readonly int? height;
     private readonly string? theme;
+    private ScreenNames? screenNames;
     private string? output;
     private bool outputIsDir;
     private bool quiet;
@@ -292,6 +294,7 @@ internal sealed partial class Session
 
             Out($"[{DateTime.Now.ToString("T", CultureInfo.InvariantCulture)}] File changed, recompiling...");
             results.Clear();
+            screenNames = null;
             ProcessInput(input);
         }
     }
@@ -589,6 +592,18 @@ internal sealed partial class Session
         return true;
     }
 
+    private ParseResult Parse(Unit unit)
+    {
+        var parsed = WireframeParser.Parse(unit.Source);
+        if (!options.Strict)
+        {
+            return parsed;
+        }
+
+        screenNames ??= new ScreenNames(options.Inputs.Select(Full));
+        return screenNames.Check(parsed, unit.InputFull, wd);
+    }
+
     /// <summary>Validate, check or render one source; adds its result. Returns whether it went without errors.</summary>
     private bool RunUnit(Unit unit, CliResult result)
     {
@@ -597,7 +612,7 @@ internal sealed partial class Session
 
         if (options.Validate)
         {
-            var parsed = WireframeParser.Parse(unit.Source);
+            var parsed = Parse(unit);
             Report(unit, result, parsed.Diagnostics);
             var valid = parsed.Diagnostics.Count == 0;
             result.Status = valid ? "valid" : "invalid";
@@ -614,7 +629,7 @@ internal sealed partial class Session
 
         if (options.Check)
         {
-            var parsed = WireframeParser.Parse(unit.Source);
+            var parsed = Parse(unit);
             Report(unit, result, parsed.Diagnostics);
             result.Status = CheckOutput(unit, stamp, renderOptions);
             if (result.Status != "up-to-date")
@@ -631,8 +646,9 @@ internal sealed partial class Session
         }
 
         var compiled = WireframeCompiler.Compile(unit.Source, renderOptions);
-        Report(unit, result, compiled.Diagnostics);
-        var errors = compiled.Diagnostics.Count;
+        var diagnostics = options.Strict ? Parse(unit).Diagnostics : compiled.Diagnostics;
+        Report(unit, result, diagnostics);
+        var errors = diagnostics.Count;
 
         if (compiled.Svg.Length == 0)
         {

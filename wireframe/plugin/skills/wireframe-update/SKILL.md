@@ -55,7 +55,7 @@ test names `:btnSave`, a picture is linked from a document. What you did not mea
 
 ## What the tool does not tell you
 
-- **An attribute nothing reads is accepted and does nothing.** If the block you are changing has one that looks
+- **An attribute nothing reads is accepted and does nothing** (`--validate --strict` reports it). If the block you are changing has one that looks
   misspelt, leave it and mention it; removing it is a change nobody asked for.
 - **A block without an id is named by its number in the document.** Adding a block above it renames its picture.
   If you add a block to a document whose blocks have no ids, say so, and propose ids rather than adding them

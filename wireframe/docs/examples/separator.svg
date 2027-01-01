@@ -13,7 +13,7 @@
       <rect x="16" y="301" width="100" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
       <text x="66" y="324" text-anchor="middle" class="wire-text" style="fill: #212529">Left</text>
     </g></g><g role="button" aria-label="Right (pushed by spacer)"><g opacity="1">
-      <rect x="148" y="301" width="224" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
-      <text x="260" y="324" text-anchor="middle" class="wire-text" style="fill: #212529">Right (pushed by spacer)</text>
+      <rect x="560" y="301" width="224" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="672" y="324" text-anchor="middle" class="wire-text" style="fill: #212529">Right (pushed by spacer)</text>
     </g></g>
 </svg>

@@ -7,6 +7,7 @@ export * from './renderer/index.js';
 export * from './cache.js';
 export * from './performance.js';
 export * from './accessibility.js';
+export * from './strict.js';
 
 import { Lexer } from './lexer/index.js';
 import { Parser, parse } from './parser/index.js';

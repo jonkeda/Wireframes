@@ -9,9 +9,9 @@
   </style>
   <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.15" /></filter></defs>
   <rect width="100%" height="100%" fill="#ffffff" />
-  <rect x="16" y="16" width="768" height="104" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="Analytics Dashboard"><text x="48" y="70.67" class="wire-text wire-text-bold" style="font-size: 20px">Analytics Dashboard</text></g><g role="button"><g><rect x="308" y="48" width="36" height="36" rx="6" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" /><rect x="318" y="58" width="16" height="16" rx="2" fill="none" stroke="#212529" stroke-width="1" stroke-dasharray="2,2" /></g></g><g role="group" aria-label="JD"><g>
-      <circle cx="372" cy="68" r="20" fill="#0d6efd" />
-      <text x="372" y="72.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
+  <rect x="16" y="16" width="768" height="104" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g role="group" aria-label="Analytics Dashboard"><text x="48" y="70.67" class="wire-text wire-text-bold" style="font-size: 20px">Analytics Dashboard</text></g><g role="button"><g><rect x="668" y="48" width="36" height="36" rx="6" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" /><rect x="678" y="58" width="16" height="16" rx="2" fill="none" stroke="#212529" stroke-width="1" stroke-dasharray="2,2" /></g></g><g role="group" aria-label="JD"><g>
+      <circle cx="732" cy="68" r="20" fill="#0d6efd" />
+      <text x="732" y="72.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
     </g></g><rect x="16" y="120" width="180" height="464" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" /><g>
       <rect x="40" y="144" width="132" height="152" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1" filter="url(#shadow)" />
       

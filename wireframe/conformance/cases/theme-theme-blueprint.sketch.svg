@@ -10,12 +10,12 @@
   <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.15" /></filter></defs>
   <rect width="100%" height="100%" fill="#fefefe" />
   <g role="group" aria-label="Blueprint Theme"><text x="16" y="31" class="wire-text wire-text-bold">Blueprint Theme</text></g><g role="group" aria-label="A technical style reminiscent of engineering blueprints and schematics."><text x="16" y="67" class="wire-text">A technical style reminiscent of engineering blueprints and schematics.</text></g><g role="group"><line x1="16" y1="88" x2="216" y2="88" stroke="#888888" stroke-width="1" /></g><path d="M16.0 106.3 Q400.0 106.6 784.0 105.1 M784.1 105.0 Q790.3 141.0 784.5 177.0 M784.0 175.6 Q400.0 174.5 16.0 178.0 M16.0 177.0 Q12.0 141.0 14.8 105.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="ACME Dashboard"><text x="32" y="136" class="wire-text wire-text-bold">ACME Dashboard</text></g><g role="textbox" aria-label="Search..." aria-placeholder="Search..."><g>
-      <path d="M224.0 120.0 Q324.0 129.1 424.0 119.9 M423.4 121.0 Q422.8 139.0 422.7 157.0 M424.0 157.8 Q324.0 150.9 224.0 157.8 M224.7 157.0 Q224.6 139.0 224.9 121.0" fill="#ffffff" stroke="#888888" stroke-width="2" />
-      <text x="236" y="144" class="wire-text wire-text-secondary">Search...</text>
+      <path d="M512.0 119.8 Q612.0 128.5 712.0 121.8 M711.6 121.0 Q711.3 139.0 711.7 157.0 M712.0 158.0 Q612.0 147.4 512.0 155.9 M512.5 157.0 Q512.1 139.0 511.9 121.0" fill="#ffffff" stroke="#888888" stroke-width="2" />
+      <text x="524" y="144" class="wire-text wire-text-secondary">Search...</text>
       
     </g></g><g role="group" aria-label="JD"><g>
-      <circle cx="460" cy="141" r="20" fill="#4a90d9" />
-      <text x="460" y="145.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
+      <circle cx="748" cy="141" r="20" fill="#4a90d9" />
+      <text x="748" y="145.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
     </g></g><path d="M16.0 192.5 Q204.0 187.9 392.0 192.1 M390.9 193.0 Q390.3 297.0 393.1 401.0 M392.0 401.3 Q204.0 407.8 16.0 399.6 M17.2 401.0 Q20.8 297.0 16.9 193.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="Navigation"><text x="32" y="224" class="wire-text wire-text-bold">Navigation</text></g><g>
       <rect x="32" y="233" width="180" height="152" rx="0" fill="#fefefe" stroke="#888888" stroke-width="2" filter="url(#shadow)" />
       
@@ -63,5 +63,5 @@
     </g></g><g role="button" aria-label="Reset"><g opacity="1">
       <path d="M532.0 390.0 Q582.0 387.6 632.0 389.4 M632.4 389.0 Q627.7 407.0 632.8 425.0 M632.0 423.8 Q582.0 423.3 532.0 425.7 M531.7 425.0 Q527.5 407.0 533.4 389.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
       <text x="582" y="412" text-anchor="middle" class="wire-text" style="fill: #333333">Reset</text>
-    </g></g><path d="M16.0 456.2 Q400.0 460.3 784.0 458.1 M783.2 457.0 Q787.3 483.0 783.1 509.0 M784.0 509.7 Q400.0 507.2 16.0 507.6 M16.9 509.0 Q13.9 483.0 16.2 457.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="System v2.1.0"><text x="32" y="488" class="wire-text">System v2.1.0</text></g><g role="group" aria-label="Last updated: 2025-12-27"><text x="184" y="488" class="wire-text">Last updated: 2025-12-27</text></g>
+    </g></g><path d="M16.0 456.2 Q400.0 460.3 784.0 458.1 M783.2 457.0 Q787.3 483.0 783.1 509.0 M784.0 509.7 Q400.0 507.2 16.0 507.6 M16.9 509.0 Q13.9 483.0 16.2 457.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="System v2.1.0"><text x="32" y="488" class="wire-text">System v2.1.0</text></g><g role="group" aria-label="Last updated: 2025-12-27"><text x="576" y="488" class="wire-text">Last updated: 2025-12-27</text></g>
 </svg>

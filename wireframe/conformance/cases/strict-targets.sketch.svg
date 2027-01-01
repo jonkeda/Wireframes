@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="508" viewBox="0 0 288 508" role="img">
+  <style>
+    .wire-text { font-family: "Comic Sans MS", cursive, sans-serif; font-size: 14px; fill: #333333; }
+    .wire-text-secondary { fill: #6c757d; }
+    .wire-text-disabled { fill: #adb5bd; }
+    .wire-text-bold { font-weight: 600; }
+    .wire-text-small { font-size: 12px; }
+    .wire-text-large { font-size: 18px; }
+  </style>
+  
+  <rect width="100%" height="100%" fill="#fefefe" />
+  <g role="button" aria-label="Right"><g opacity="1">
+      <path d="M16.0 15.0 Q66.0 22.3 116.0 14.8 M115.4 16.0 Q118.2 34.0 114.8 52.0 M116.0 52.8 Q66.0 42.6 16.0 51.3 M16.7 52.0 Q14.5 34.0 16.2 16.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="66" y="39" text-anchor="middle" class="wire-text" style="fill: #333333">Right</text>
+    </g></g><g role="button" aria-label="Right, other case"><g opacity="1">
+      <path d="M16.0 59.8 Q100.0 66.0 184.0 58.6 M182.7 60.0 Q184.9 78.0 183.0 96.0 M184.0 96.1 Q100.0 90.9 16.0 95.5 M17.4 96.0 Q16.3 78.0 16.6 60.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="100" y="83" text-anchor="middle" class="wire-text" style="fill: #333333">Right, other case</text>
+    </g></g><g role="button" aria-label="Right, an id"><g opacity="1">
+      <path d="M16.0 103.8 Q80.0 101.6 144.0 104.9 M142.6 104.0 Q142.4 122.0 143.6 140.0 M144.0 140.1 Q80.0 141.8 16.0 139.4 M17.5 140.0 Q20.5 122.0 15.3 104.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="80" y="127" text-anchor="middle" class="wire-text" style="fill: #333333">Right, an id</text>
+    </g></g><g role="button" aria-label="Right, special"><g opacity="1">
+      <path d="M16.0 148.3 Q88.0 150.9 160.0 149.3 M161.1 148.0 Q163.0 166.0 159.2 184.0 M160.0 183.6 Q88.0 182.0 16.0 183.8 M15.0 184.0 Q14.6 166.0 16.0 148.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="88" y="171" text-anchor="middle" class="wire-text" style="fill: #333333">Right, special</text>
+    </g></g><g role="button" aria-label="Right, as a modal"><g opacity="1">
+      <path d="M16.0 193.3 Q100.0 185.5 184.0 193.2 M184.1 192.0 Q185.1 210.0 182.8 228.0 M184.0 226.6 Q100.0 233.6 16.0 227.0 M16.0 228.0 Q17.8 210.0 16.2 192.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="100" y="215" text-anchor="middle" class="wire-text" style="fill: #333333">Right, as a modal</text>
+    </g></g><g role="button" aria-label="Wrong"><g opacity="1">
+      <path d="M16.0 235.6 Q66.0 229.1 116.0 236.3 M114.8 236.0 Q117.1 254.0 115.9 272.0 M116.0 272.2 Q66.0 276.6 16.0 272.4 M17.3 272.0 Q17.8 254.0 15.1 236.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="66" y="259" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong</text>
+    </g></g><g role="button" aria-label="Wrong, one letter"><g opacity="1">
+      <path d="M16.0 280.3 Q100.0 272.4 184.0 280.4 M185.1 280.0 Q182.1 298.0 184.1 316.0 M184.0 315.5 Q100.0 322.3 16.0 315.0 M15.0 316.0 Q15.7 298.0 16.2 280.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="100" y="303" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong, one letter</text>
+    </g></g><g role="button" aria-label="Wrong, an id in another case"><g opacity="1">
+      <path d="M16.0 323.3 Q144.0 321.1 272.0 323.0 M271.1 324.0 Q267.7 342.0 271.2 360.0 M272.0 360.6 Q144.0 363.8 16.0 359.1 M17.0 360.0 Q18.1 342.0 17.1 324.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="144" y="347" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong, an id in another case</text>
+    </g></g><g role="button" aria-label="Wrong, a modal"><g opacity="1">
+      <path d="M16.0 368.9 Q88.0 373.9 160.0 368.9 M160.5 368.0 Q160.9 386.0 159.7 404.0 M160.0 403.0 Q88.0 399.0 16.0 404.2 M15.6 404.0 Q14.0 386.0 15.3 368.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="88" y="391" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong, a modal</text>
+    </g></g><g role="button" aria-label="Wrong, a drawer"><g opacity="1">
+      <path d="M16.0 412.9 Q92.0 417.2 168.0 410.8 M168.5 412.0 Q166.7 430.0 166.7 448.0 M168.0 447.0 Q92.0 439.7 16.0 447.3 M15.6 448.0 Q16.1 430.0 16.2 412.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="92" y="435" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong, a drawer</text>
+    </g></g><g role="button" aria-label="Wrong, not special"><g opacity="1">
+      <path d="M16.0 454.9 Q104.0 451.9 192.0 454.6 M191.5 456.0 Q189.3 474.0 193.3 492.0 M192.0 493.0 Q104.0 493.0 16.0 491.5 M16.6 492.0 Q17.5 474.0 16.7 456.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
+      <text x="104" y="479" text-anchor="middle" class="wire-text" style="fill: #333333">Wrong, not special</text>
+    </g></g>
+</svg>

@@ -412,16 +412,31 @@ internal sealed partial class LayoutEngine
             ? Js.Max(0, (context.AvailableWidth - gaps - fixedTotal) / flexCount)
             : 0;
 
+        // With no such child, the Spacers without a width of their own share it: what follows one goes to the far side
+        var spacers = flexCount > 0 ? 0 : children.Count(IsGrowingSpacer);
+        var spacerExtra = spacers > 0
+            ? Js.Max(0, context.AvailableWidth - gaps - fixedTotal) / spacers
+            : 0;
+
         for (var i = 0; i < children.Count; i++)
         {
             var childContext = new Context(x, context.Y, intrinsic[i] ?? flexWidth, context.AvailableHeight);
             var layout = LayoutElement(children[i], childContext);
+            if (spacerExtra > 0 && IsGrowingSpacer(children[i]))
+            {
+                layout.Bounds.Width += spacerExtra;
+            }
+
             layouts.Add(layout);
             x = layout.Bounds.X + layout.Bounds.Width + gap;
         }
 
         return layouts;
     }
+
+    /// <summary>A Spacer that takes the room a row has left: one without a width of its own.</summary>
+    private static bool IsGrowingSpacer(ElementNode child) =>
+        child is ControlNode { ControlType: "Spacer" } && !Js.Truthy(GetSizeAttribute(child, "w") ?? 0);
 
     private List<LayoutInfo> LayoutGrid(IReadOnlyList<ElementNode> children, Context context, double gap, ElementNode? parentNode)
     {

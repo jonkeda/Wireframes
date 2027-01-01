@@ -129,6 +129,23 @@ async function expected(source) {
   return files;
 }
 
+// The strict check's errors of every case that has any, in one file. The screens its targets may lead to are these two.
+const strictFile = path.join(root, 'conformance', 'strict.json');
+const strictScreens = ['Library', 'Reader'];
+
+async function strictErrors(cases) {
+  const core = await import(new URL('../packages/core/dist/index.js', import.meta.url));
+  const found = {};
+  for (const file of cases) {
+    const { document } = core.parse(fs.readFileSync(file, 'utf8'));
+    const errors = document ? core.checkStrict(document, strictScreens) : [];
+    if (errors.length > 0) {
+      found[path.basename(file, '.wire')] = errors.map((e) => `${e.location.line},${e.location.column}: ${e.message}`);
+    }
+  }
+  return json({ screens: strictScreens, errors: found });
+}
+
 async function writeOrCheck(check) {
   const cases = walk(casesDir, '.wire');
   let different = 0;
@@ -163,6 +180,11 @@ async function writeOrCheck(check) {
         else fs.unlinkSync(target);
       }
     }
+  }
+  const strict = await strictErrors(cases);
+  if (!fs.existsSync(strictFile) || fs.readFileSync(strictFile, 'utf8') !== strict) {
+    if (check) { console.error('strict.json: not what the implementation gives now'); different++; }
+    else { fs.writeFileSync(strictFile, strict, 'utf8'); written++; }
   }
   if (check) {
     console.log(different === 0 ? `${cases.length} cases: every file is what the implementation gives.` : `${different} files differ.`);

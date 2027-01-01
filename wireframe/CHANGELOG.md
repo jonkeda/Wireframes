@@ -21,8 +21,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 **A plugin for Claude Code** (`plugin/`): the skills `wireframe-create`, `wireframe-update` and
 `wireframe-render`, and the two hooks. `scripts/skill-trials.mjs` tries the skills.
 
-**The conformance set** (`conformance/cases`, 371 cases): source, parse tree, diagnostics and the SVG in each
+**The conformance set** (`conformance/cases`, 399 cases): source, parse tree, diagnostics and the SVG in each
 theme. Both implementations are tested against it; `pnpm conformance:check` and `dotnet test`.
+
+**`--strict`** (both command-line tools; `checkStrict` and `StrictCheck` in the libraries): an attribute nothing
+reads and a target (`@name`) that leads nowhere are errors, with the nearest name as a hint. Off by default.
+`conformance/strict.json` holds what it says of every case.
 
 ### Changed
 
@@ -40,6 +44,8 @@ empty box, so most components showed a frame or nothing.
 **Layout and drawing**
 - `title="…"` on a card, a panel, a modal or a dialog is drawn; a dialog's title no longer lies over its content.
 - `width=` and `height=` are read as `w=` and `h=`; `justify=end|center|between` places a `Horizontal`'s children.
+- `Spacer` in a `Horizontal` takes the room the row has left, so what follows goes to the far side; it was always 16
+  wide. Several share the room; one with `w=`, or beside a child that takes the room itself, keeps its width.
 - A section is as high as its content and honours `w=` and `h=`; before, a card took the whole height of the page.
 - The colour of a text (a tab, a link, a page number) is applied; the class of every text used to win over it.
 - The shadow filter that cards, menus and toasts point at is defined.
@@ -56,7 +62,7 @@ empty box, so most components showed a frame or nothing.
 
 ### Known
 
-- An attribute nothing reads is accepted without a word and does nothing.
+- An attribute nothing reads is accepted without a word and does nothing, unless `--strict` is given.
 - The documentation uses a few words that are not in the language (`RadioButton`, `Group`, `ListItem`, `Bubble`).
 
 Fixes from a review of the language as a source for specifications (2026-11-18).

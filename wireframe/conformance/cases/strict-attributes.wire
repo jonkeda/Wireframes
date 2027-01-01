@@ -1,0 +1,17 @@
+wireframe clean
+    // Each of these is accepted and ignored: the strict check reports it
+    Vertical gpa=16
+        Button "Save" :btnSave widht=200 heigth=40
+        Button "Open" icon="folder"
+        Checkbox "Remember me" checked=true
+        Alert "Gone" mesage="Nobody reads this"
+        if loggedIn
+            Label "Hello" colour="red"
+        else
+            Label "Sign in" wd=3
+        /if
+        Dropdown "Language"
+            Option "Dutch" valeu="nl"
+        /Dropdown
+    /Vertical
+/wireframe

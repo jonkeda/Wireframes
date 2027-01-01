@@ -1,0 +1,486 @@
+{
+  "attributes": {},
+  "children": [
+    {
+      "attributes": {
+        "w": 560
+      },
+      "children": [
+        {
+          "attributes": {
+            "gap": 8
+          },
+          "children": [
+            {
+              "attributes": {
+                "level": 2
+              },
+              "controlType": "Heading",
+              "end": {
+                "column": 38,
+                "line": 4,
+                "offset": 93
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 4,
+                "offset": 68
+              },
+              "text": "Library",
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 5,
+                "offset": 112
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 5,
+                "offset": 106
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 41,
+                "line": 6,
+                "offset": 153
+              },
+              "modifiers": {
+                "primary": true
+              },
+              "start": {
+                "column": 13,
+                "line": 6,
+                "offset": 125
+              },
+              "text": "Open a text",
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 7,
+            "offset": 173
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 3,
+            "offset": 39
+          },
+          "type": "Layout"
+        },
+        {
+          "attributes": {
+            "gap": 8
+          },
+          "children": [
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 9,
+                "offset": 217
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 9,
+                "offset": 211
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 35,
+                "line": 10,
+                "offset": 252
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 10,
+                "offset": 230
+              },
+              "text": "In the middle",
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 11,
+                "offset": 271
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 11,
+                "offset": 265
+              },
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 12,
+            "offset": 291
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 8,
+            "offset": 182
+          },
+          "type": "Layout"
+        },
+        {
+          "attributes": {
+            "gap": 8
+          },
+          "children": [
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 31,
+                "line": 14,
+                "offset": 347
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 14,
+                "offset": 329
+              },
+              "text": "Own width",
+              "type": "Control"
+            },
+            {
+              "attributes": {
+                "w": 40
+              },
+              "controlType": "Spacer",
+              "end": {
+                "column": 24,
+                "line": 15,
+                "offset": 371
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 15,
+                "offset": 360
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 30,
+                "line": 16,
+                "offset": 401
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 16,
+                "offset": 384
+              },
+              "text": "After 40",
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 17,
+            "offset": 421
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 13,
+            "offset": 300
+          },
+          "type": "Layout"
+        },
+        {
+          "attributes": {
+            "gap": 8
+          },
+          "children": [
+            {
+              "attributes": {
+                "w": 300
+              },
+              "controlType": "Button",
+              "end": {
+                "column": 35,
+                "line": 19,
+                "offset": 481
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 19,
+                "offset": 459
+              },
+              "text": "No room",
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 20,
+                "offset": 500
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 20,
+                "offset": 494
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {
+                "w": 300
+              },
+              "controlType": "Button",
+              "end": {
+                "column": 35,
+                "line": 21,
+                "offset": 535
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 21,
+                "offset": 513
+              },
+              "text": "No room",
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 22,
+            "offset": 555
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 18,
+            "offset": 430
+          },
+          "type": "Layout"
+        },
+        {
+          "attributes": {
+            "gap": 8
+          },
+          "children": [
+            {
+              "attributes": {},
+              "children": [
+                {
+                  "attributes": {},
+                  "controlType": "Label",
+                  "end": {
+                    "column": 48,
+                    "line": 25,
+                    "offset": 649
+                  },
+                  "modifiers": {},
+                  "start": {
+                    "column": 17,
+                    "line": 25,
+                    "offset": 618
+                  },
+                  "text": "This one takes the room",
+                  "type": "Control"
+                }
+              ],
+              "end": {
+                "column": 22,
+                "line": 26,
+                "offset": 671
+              },
+              "layoutType": "Vertical",
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 24,
+                "offset": 593
+              },
+              "type": "Layout"
+            },
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 27,
+                "offset": 690
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 27,
+                "offset": 684
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 30,
+                "line": 28,
+                "offset": 720
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 28,
+                "offset": 703
+              },
+              "text": "Far side",
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 29,
+            "offset": 740
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 23,
+            "offset": 564
+          },
+          "type": "Layout"
+        },
+        {
+          "attributes": {
+            "gap": 8,
+            "justify": "between"
+          },
+          "children": [
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 28,
+                "line": 31,
+                "offset": 809
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 31,
+                "offset": 794
+              },
+              "text": "Spacer",
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Spacer",
+              "end": {
+                "column": 19,
+                "line": 32,
+                "offset": 828
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 32,
+                "offset": 822
+              },
+              "type": "Control"
+            },
+            {
+              "attributes": {},
+              "controlType": "Button",
+              "end": {
+                "column": 33,
+                "line": 33,
+                "offset": 861
+              },
+              "modifiers": {},
+              "start": {
+                "column": 13,
+                "line": 33,
+                "offset": 841
+              },
+              "text": "And justify",
+              "type": "Control"
+            }
+          ],
+          "end": {
+            "column": 20,
+            "line": 34,
+            "offset": 881
+          },
+          "layoutType": "Horizontal",
+          "modifiers": {},
+          "start": {
+            "column": 9,
+            "line": 30,
+            "offset": 749
+          },
+          "type": "Layout"
+        }
+      ],
+      "end": {
+        "column": 10,
+        "line": 35,
+        "offset": 891
+      },
+      "modifiers": {},
+      "sectionType": "Card",
+      "start": {
+        "column": 5,
+        "line": 2,
+        "offset": 20
+      },
+      "type": "Section"
+    }
+  ],
+  "dataSections": [],
+  "end": {
+    "column": 11,
+    "line": 36,
+    "offset": 902
+  },
+  "start": {
+    "column": 1,
+    "line": 1,
+    "offset": 0
+  },
+  "style": "clean",
+  "type": "Document"
+}

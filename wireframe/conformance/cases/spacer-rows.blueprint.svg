@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320" role="img">
+  <style>
+    .wire-text { font-family: "Courier New", monospace; font-size: 14px; fill: #ffffff; }
+    .wire-text-secondary { fill: #a0c4e8; }
+    .wire-text-disabled { fill: #adb5bd; }
+    .wire-text-bold { font-weight: 600; }
+    .wire-text-small { font-size: 12px; }
+    .wire-text-large { font-size: 18px; }
+  </style>
+  <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.15" /></filter></defs>
+  <rect width="100%" height="100%" fill="#1e3a5f" />
+  <rect x="16" y="16" width="560" height="288" rx="8" fill="#1e3a5f" stroke="#4a7ab0" stroke-width="1" filter="url(#shadow)" /><g role="group" aria-label="Library"><text x="32" y="54.67" class="wire-text wire-text-bold" style="font-size: 20px">Library</text></g><g role="button" aria-label="Open a text"><g opacity="1">
+      <rect x="440" y="32" width="120" height="36" rx="4" fill="#ffffff" stroke="#4a7ab0" stroke-width="1" />
+      <text x="500" y="55" text-anchor="middle" class="wire-text" style="fill: #1e3a5f">Open a text</text>
+    </g></g><g role="button" aria-label="In the middle"><g opacity="1">
+      <rect x="228" y="76" width="136" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="296" y="99" text-anchor="middle" class="wire-text" style="fill: #ffffff">In the middle</text>
+    </g></g><g role="button" aria-label="Own width"><g opacity="1">
+      <rect x="32" y="120" width="104" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="84" y="143" text-anchor="middle" class="wire-text" style="fill: #ffffff">Own width</text>
+    </g></g><g role="button" aria-label="After 40"><g opacity="1">
+      <rect x="192" y="120" width="100" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="242" y="143" text-anchor="middle" class="wire-text" style="fill: #ffffff">After 40</text>
+    </g></g><g role="button" aria-label="No room"><g opacity="1">
+      <rect x="32" y="164" width="300" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="182" y="187" text-anchor="middle" class="wire-text" style="fill: #ffffff">No room</text>
+    </g></g><g role="button" aria-label="No room"><g opacity="1">
+      <rect x="364" y="164" width="300" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="514" y="187" text-anchor="middle" class="wire-text" style="fill: #ffffff">No room</text>
+    </g></g><g role="group" aria-label="This one takes the room"><text x="32" y="223" class="wire-text">This one takes the room</text></g><g role="button" aria-label="Far side"><g opacity="1">
+      <rect x="460" y="208" width="100" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="510" y="231" text-anchor="middle" class="wire-text" style="fill: #ffffff">Far side</text>
+    </g></g><g role="button" aria-label="Spacer"><g opacity="1">
+      <rect x="32" y="252" width="100" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="82" y="275" text-anchor="middle" class="wire-text" style="fill: #ffffff">Spacer</text>
+    </g></g><g role="button" aria-label="And justify"><g opacity="1">
+      <rect x="440" y="252" width="120" height="36" rx="4" fill="#2a4a6f" stroke="#4a7ab0" stroke-width="1" />
+      <text x="500" y="275" text-anchor="middle" class="wire-text" style="fill: #ffffff">And justify</text>
+    </g></g>
+</svg>

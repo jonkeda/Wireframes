@@ -23,7 +23,7 @@
       <text x="44" y="321" class="wire-text wire-text-secondary">••••</text>
       <text x="220" y="321" text-anchor="end" fill="#dc3545">*</text>
     </g></g><g role="checkbox" aria-label="Remember me" aria-checked="false"><g><rect x="32" y="357" width="18" height="18" rx="2" fill="#ffffff" stroke="#dee2e6" stroke-width="1" /><text x="58" y="371" class="wire-text">Remember me</text></g></g><g role="link" aria-label="Forgot password?"><g>
-      <text x="214" y="369" class="wire-text" style="fill: #0d6efd; text-decoration: underline">Forgot password?</text>
+      <text x="272" y="369" class="wire-text" style="fill: #0d6efd; text-decoration: underline">Forgot password?</text>
     </g></g><g role="button" aria-label="Sign In"><g opacity="1">
       <rect x="32" y="398" width="100" height="36" rx="6" fill="#0d6efd" stroke="#dee2e6" stroke-width="1" />
       <text x="82" y="421" text-anchor="middle" class="wire-text" style="fill: #ffffff">Sign In</text>

@@ -18,7 +18,7 @@
       <text x="44" y="203" class="wire-text wire-text-secondary">••••</text>
       
     </g></g><g role="checkbox" aria-label="Remember me" aria-checked="false"><g><rect x="32" y="235" width="18" height="18" rx="2" fill="#ffffff" stroke="#888888" stroke-width="2" /><text x="58" y="249" class="wire-text">Remember me</text></g></g><g role="link" aria-label="Forgot password?"><g>
-      <text x="214" y="247" class="wire-text" style="fill: #4a90d9; text-decoration: underline">Forgot password?</text>
+      <text x="222" y="247" class="wire-text" style="fill: #4a90d9; text-decoration: underline">Forgot password?</text>
     </g></g><g role="button" aria-label="Sign In"><g opacity="1">
       <path d="M32.0 273.0 Q82.0 270.4 132.0 271.3 M132.4 272.0 Q129.0 290.0 133.3 308.0 M132.0 306.8 Q82.0 308.7 32.0 306.8 M31.7 308.0 Q33.8 290.0 32.7 272.0" fill="#4a90d9" stroke="#888888" stroke-width="2" />
       <text x="82" y="295" text-anchor="middle" class="wire-text" style="fill: #ffffff">Sign In</text>

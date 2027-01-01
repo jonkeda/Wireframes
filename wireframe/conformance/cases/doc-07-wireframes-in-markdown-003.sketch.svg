@@ -9,9 +9,9 @@
   </style>
   <defs><filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="1" stdDeviation="2" flood-opacity="0.15" /></filter></defs>
   <rect width="100%" height="100%" fill="#fefefe" />
-  <path d="M16.0 15.5 Q400.0 9.0 784.0 15.2 M782.9 16.0 Q779.7 68.0 784.3 120.0 M784.0 120.4 Q400.0 125.7 16.0 121.5 M17.2 120.0 Q19.4 68.0 14.7 16.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="Analytics Dashboard"><text x="48" y="70.67" class="wire-text wire-text-bold" style="font-size: 20px">Analytics Dashboard</text></g><g role="button"><g><rect x="308" y="48" width="36" height="36" rx="0" fill="#f0f0f0" stroke="#888888" stroke-width="2" /><rect x="318" y="58" width="16" height="16" rx="2" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="2,2" /></g></g><g role="group" aria-label="JD"><g>
-      <circle cx="372" cy="68" r="20" fill="#4a90d9" />
-      <text x="372" y="72.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
+  <path d="M16.0 15.5 Q400.0 9.0 784.0 15.2 M782.9 16.0 Q779.7 68.0 784.3 120.0 M784.0 120.4 Q400.0 125.7 16.0 121.5 M17.2 120.0 Q19.4 68.0 14.7 16.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g role="group" aria-label="Analytics Dashboard"><text x="48" y="70.67" class="wire-text wire-text-bold" style="font-size: 20px">Analytics Dashboard</text></g><g role="button"><g><rect x="668" y="48" width="36" height="36" rx="0" fill="#f0f0f0" stroke="#888888" stroke-width="2" /><rect x="678" y="58" width="16" height="16" rx="2" fill="none" stroke="#333333" stroke-width="1" stroke-dasharray="2,2" /></g></g><g role="group" aria-label="JD"><g>
+      <circle cx="732" cy="68" r="20" fill="#4a90d9" />
+      <text x="732" y="72.44" text-anchor="middle" class="wire-text" style="fill: #ffffff; font-size: 13.33px">J</text>
     </g></g><path d="M16.0 120.6 Q106.0 127.0 196.0 120.0 M196.8 120.0 Q196.4 352.0 195.9 584.0 M196.0 583.2 Q106.0 577.8 16.0 585.1 M15.3 584.0 Q15.2 352.0 15.1 120.0" fill="#f5f5f5" stroke="#888888" stroke-width="2" /><g>
       <rect x="40" y="144" width="132" height="152" rx="0" fill="#fefefe" stroke="#888888" stroke-width="2" filter="url(#shadow)" />
       

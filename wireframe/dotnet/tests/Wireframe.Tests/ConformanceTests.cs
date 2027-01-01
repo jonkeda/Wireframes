@@ -1,4 +1,5 @@
 using System.Text;
+using System.Text.Json;
 using Wireframe.Syntax;
 
 namespace Wireframe.Tests;
@@ -42,7 +43,7 @@ public class ConformanceTests
     [Fact]
     public void The_set_has_every_case()
     {
-        Assert.Equal(396, Directory.GetFiles(CasesDirectory(), "*.wire").Length);
+        Assert.Equal(399, Directory.GetFiles(CasesDirectory(), "*.wire").Length);
     }
 
     [Theory]
@@ -61,5 +62,28 @@ public class ConformanceTests
         var dir = CasesDirectory();
         var result = WireframeParser.Parse(ReadRaw(Path.Combine(dir, name + ".wire")));
         Assert.Equal(ReadRaw(Path.Combine(dir, name + ".diagnostics.json")), SyntaxJson.Write(result.Diagnostics));
+    }
+
+    /// <summary><c>conformance/strict.json</c>: the strict check's errors of every case that has any.</summary>
+    [Fact]
+    public void Strict_errors_match()
+    {
+        var dir = CasesDirectory();
+        using var file = JsonDocument.Parse(ReadRaw(Path.Combine(dir, "..", "strict.json")));
+        var screens = file.RootElement.GetProperty("screens").EnumerateArray().Select(s => s.GetString()!).ToList();
+        var expected = file.RootElement.GetProperty("errors").EnumerateObject()
+            .SelectMany(c => c.Value.EnumerateArray().Select(e => c.Name + " " + e.GetString())).Order(StringComparer.Ordinal);
+
+        var actual = new List<string>();
+        foreach (var path in Directory.GetFiles(dir, "*.wire"))
+        {
+            if (WireframeParser.Parse(ReadRaw(path)).Document is { } document)
+            {
+                actual.AddRange(StrictCheck.Run(document, screens)
+                    .Select(d => $"{Path.GetFileNameWithoutExtension(path)} {d.Line},{d.Column}: {d.Message}"));
+            }
+        }
+
+        Assert.Equal(expected, actual.Order(StringComparer.Ordinal));
     }
 }

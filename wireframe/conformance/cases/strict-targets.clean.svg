@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="508" viewBox="0 0 288 508" role="img">
+  <style>
+    .wire-text { font-family: system-ui, -apple-system, sans-serif; font-size: 14px; fill: #212529; }
+    .wire-text-secondary { fill: #6c757d; }
+    .wire-text-disabled { fill: #adb5bd; }
+    .wire-text-bold { font-weight: 600; }
+    .wire-text-small { font-size: 12px; }
+    .wire-text-large { font-size: 18px; }
+  </style>
+  
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g role="button" aria-label="Right"><g opacity="1">
+      <rect x="16" y="16" width="100" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="66" y="39" text-anchor="middle" class="wire-text" style="fill: #212529">Right</text>
+    </g></g><g role="button" aria-label="Right, other case"><g opacity="1">
+      <rect x="16" y="60" width="168" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="100" y="83" text-anchor="middle" class="wire-text" style="fill: #212529">Right, other case</text>
+    </g></g><g role="button" aria-label="Right, an id"><g opacity="1">
+      <rect x="16" y="104" width="128" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="80" y="127" text-anchor="middle" class="wire-text" style="fill: #212529">Right, an id</text>
+    </g></g><g role="button" aria-label="Right, special"><g opacity="1">
+      <rect x="16" y="148" width="144" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="88" y="171" text-anchor="middle" class="wire-text" style="fill: #212529">Right, special</text>
+    </g></g><g role="button" aria-label="Right, as a modal"><g opacity="1">
+      <rect x="16" y="192" width="168" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="100" y="215" text-anchor="middle" class="wire-text" style="fill: #212529">Right, as a modal</text>
+    </g></g><g role="button" aria-label="Wrong"><g opacity="1">
+      <rect x="16" y="236" width="100" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="66" y="259" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong</text>
+    </g></g><g role="button" aria-label="Wrong, one letter"><g opacity="1">
+      <rect x="16" y="280" width="168" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="100" y="303" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong, one letter</text>
+    </g></g><g role="button" aria-label="Wrong, an id in another case"><g opacity="1">
+      <rect x="16" y="324" width="256" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="144" y="347" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong, an id in another case</text>
+    </g></g><g role="button" aria-label="Wrong, a modal"><g opacity="1">
+      <rect x="16" y="368" width="144" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="88" y="391" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong, a modal</text>
+    </g></g><g role="button" aria-label="Wrong, a drawer"><g opacity="1">
+      <rect x="16" y="412" width="152" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="92" y="435" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong, a drawer</text>
+    </g></g><g role="button" aria-label="Wrong, not special"><g opacity="1">
+      <rect x="16" y="456" width="176" height="36" rx="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+      <text x="104" y="479" text-anchor="middle" class="wire-text" style="fill: #212529">Wrong, not special</text>
+    </g></g>
+</svg>

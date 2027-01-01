@@ -50,7 +50,7 @@
       <text x="144" y="900" class="wire-text" style="fill: #0d6efd; text-decoration: underline">Support</text>
     </g></g><g role="link" aria-label="Privacy Policy"><g>
       <text x="208" y="900" class="wire-text" style="fill: #0d6efd; text-decoration: underline">Privacy Policy</text>
-    </g></g><g role="group" aria-label="v2.0.0"><text x="352" y="900" class="wire-text">v2.0.0</text></g><g role="alert" aria-label="Changes saved successfully!"><g>
+    </g></g><g role="group" aria-label="v2.0.0"><text x="718" y="900" class="wire-text">v2.0.0</text></g><g role="alert" aria-label="Changes saved successfully!"><g>
       <rect x="16" y="929" width="320" height="56" rx="6" fill="#ffffff" stroke="#dee2e6" stroke-width="1" filter="url(#shadow)" />
       <rect x="16" y="929" width="4" height="56" rx="6 0 0 6" fill="#198754" />
       <text x="32" y="962" class="wire-text">Changes saved successfully!</text>

@@ -24,10 +24,11 @@ wireframe clean
 - `:name` gives an element an id (`:txtEmail`). Give one to every field a rule, a test or a later change will name.
 - `@Target` says where a click leads (`Label "Sign up" @Register`).
 - `name=value` is an attribute (`gap=16`, `w=300`); a bare word is a modifier (`primary`).
-- **An attribute nothing reads is accepted and does nothing**: no error is given, so a misspelt one is silent. The
-  ones that do something: `w` and `h` (also written `width` and `height`), `gap`, `padding`, `cols`, `rows`,
-  `align`, `justify`, `title`, `level`, `size`, `variant`, `type`, `value`, `page`, `total`, `steps`, `current`,
-  `dock`, and `canvas`, `x`, `y` in a `Canvas`.
+- **An attribute nothing reads is accepted and does nothing**, and so is a target that leads nowhere. `--strict`
+  makes both an error (`wire login.wire --validate --strict`). The attributes that do something: `w` and `h` (also
+  written `width` and `height`), `gap`, `padding`, `cols`, `rows`, `grid`, `align`, `justify`, `title`, `label`,
+  `placeholder`, `tooltip`, `level`, `size`, `variant`, `type`, `value`, `min`, `max`, `page`, `total`, `steps`,
+  `current`, `show`, `dock`, and `canvas`, `x`, `y` in a `Canvas`. An icon is written `$name`, not `icon="name"`.
 
 ## Layouts: how things are placed
 

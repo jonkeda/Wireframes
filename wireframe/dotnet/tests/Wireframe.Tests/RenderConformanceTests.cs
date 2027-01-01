@@ -139,6 +139,6 @@ public class RenderConformanceTests
             }
         }
 
-        Assert.Equal(1580, count);
+        Assert.Equal(1592, count);
     }
 }

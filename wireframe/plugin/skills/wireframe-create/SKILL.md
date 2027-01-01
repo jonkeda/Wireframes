@@ -59,8 +59,9 @@ draws it, and you show the picture.
 
 ## What the tool does not tell you
 
-- **An attribute nothing reads is accepted and does nothing.** A misspelt attribute (`widht=200`) gives no error
-  and no effect. The attributes that work are listed in the reference.
+- **An attribute nothing reads is accepted and does nothing**, unless you ask: `wire spec.md --validate --strict`
+  reports a misspelt attribute (`widht=200`) and a target that leads nowhere (`@Nowhere`).
+  The attributes that work are listed in the reference.
 - **A word that is not in the language is an error at its line** (`Unexpected token: RadioButton`). Older
   documentation uses a few such words; the reference has what to write.
 

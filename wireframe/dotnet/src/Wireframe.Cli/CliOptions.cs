@@ -79,6 +79,9 @@ public sealed class CliOptions
     /// <summary><c>--check</c>.</summary>
     public bool Check { get; set; }
 
+    /// <summary><c>--strict</c>: what the language ignores is an error.</summary>
+    public bool Strict { get; set; }
+
     /// <summary><c>--stdin</c>.</summary>
     public bool Stdin { get; set; }
 
@@ -121,6 +124,7 @@ public sealed class CliOptions
         ["--version"] = "version",
         ["--json"] = "json",
         ["--check"] = "check",
+        ["--strict"] = "strict",
         ["--stdin"] = "stdin",
         ["--link"] = "link",
         ["--stamp"] = "stamp",
@@ -224,6 +228,7 @@ public sealed class CliOptions
                     case "version": options.Version = true; break;
                     case "json": options.Json = true; break;
                     case "check": options.Check = true; break;
+                    case "strict": options.Strict = true; break;
                     case "stdin": options.Stdin = true; break;
                     case "link": options.Link = true; break;
                     default: options.Stamp = true; break;

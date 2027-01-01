@@ -25,7 +25,7 @@
       <path d="M32.0 328.7 Q82.0 332.9 132.0 327.2 M132.7 328.0 Q131.6 346.0 131.0 364.0 M132.0 363.2 Q82.0 360.0 32.0 362.8 M31.4 364.0 Q32.7 346.0 32.6 328.0" fill="#f0f0f0" stroke="#888888" stroke-width="2" />
       <text x="82" y="351" text-anchor="middle" class="wire-text" style="fill: #333333">Back</text>
     </g></g><g role="button" aria-label="Continue"><g opacity="1">
-      <path d="M164.0 327.9 Q214.0 330.1 264.0 328.9 M262.6 328.0 Q268.3 346.0 263.3 364.0 M264.0 364.0 Q214.0 359.8 164.0 362.8 M162.5 364.0 Q160.0 346.0 164.0 328.0" fill="#4a90d9" stroke="#888888" stroke-width="2" />
-      <text x="214" y="351" text-anchor="middle" class="wire-text" style="fill: #ffffff">Continue</text>
+      <path d="M400.0 327.4 Q450.0 333.1 500.0 329.1 M499.0 328.0 Q500.3 346.0 500.1 364.0 M500.0 364.4 Q450.0 355.8 400.0 363.9 M401.1 364.0 Q400.9 346.0 399.5 328.0" fill="#4a90d9" stroke="#888888" stroke-width="2" />
+      <text x="450" y="351" text-anchor="middle" class="wire-text" style="fill: #ffffff">Continue</text>
     </g></g>
 </svg>

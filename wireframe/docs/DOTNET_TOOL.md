@@ -69,6 +69,7 @@ picture that does not carry the line.
 | `-t, --theme <name>` | `clean`, `sketch`, `blueprint`, `realistic`; otherwise the document's own first line |
 | `-w, --width`, `-h, --height` | The picture's width, and its least height |
 | `-v, --validate` | Check only |
+| `--strict` | Also an error: an attribute nothing reads (`widht=200`), a target that leads nowhere (`@Nowhere`) |
 | `--check` | Write nothing; exit 1 when something is not current |
 | `--link` | Image lines in a Markdown document |
 | `--block <id\|n>` | One block of a Markdown document |
@@ -80,6 +81,11 @@ picture that does not carry the line.
 Errors are printed as `file(line,column): error: message`, with a Markdown document's own line and column. The
 exit code is 0 when all went well, 1 when a source has an error or cannot be read or written, 2 for a wrong
 command line.
+
+`--strict` goes with a render, `--validate`, `--check` and `wire parse`. A target leads somewhere when it is a
+`.wire` file beside the input or among the inputs, by its name (`@Library` for `library.wire`), a block id of the
+document or of another input, or an id in the same wireframe; `@:back` and `@:close` always do. The check knows the
+attributes of the whole language, not which element reads which: `rows=` on a `Button` is not reported.
 
 Other commands: `wire parse <file>` prints the parse tree as JSON; `wire components [<name>]` lists the words of
 the language.

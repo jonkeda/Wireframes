@@ -1,0 +1,16 @@
+wireframe clean
+    // The screens there are: Library and Reader
+    Vertical gap=8
+        Button "Right" :btnRight @Library
+        Button "Right, other case" @reader
+        Button "Right, an id" @btnRight
+        Button "Right, special" @:back
+        Button "Right, as a modal" @:modal:Reader
+        Button "Wrong" @Nowhere
+        Button "Wrong, one letter" @Libary
+        Button "Wrong, an id in another case" @btnright
+        Button "Wrong, a modal" @:modal:Help
+        Button "Wrong, a drawer" @:drawer:Raeder
+        Button "Wrong, not special" @:bakc
+    /Vertical
+/wireframe
